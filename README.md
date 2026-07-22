@@ -47,20 +47,6 @@ pip install -e .
 
 Running simulations requires a working **libCellML** / **SUNDIALS** toolchain for compiling `model_fetal_36`. Full patient optimisation also needs a local clinical workbook (not redistributed—see [Optimization/data/README.md](Optimization/data/README.md)).
 
-## Included vs excluded
-
-**Included**
-
-- Model + solver source
-- SA aggregate results (`SA/results_morris_then_sobol`, `SA/results_sobol_only`)
-- Optimisation **source and documentation**
-- Thesis PDF
-
-**Excluded**
-
-- IMPACT cohort Excel / Doppler image assets
-- Per-patient optimisation result trees and HPC logs
-
 ## Attribution
 
 Thesis work at Universitat Pompeu Fabra. Code packaging builds on `cellmlProcess` / `libcellmlSolver` utilities. Clinical data from IMPACT BCN (NCT03166332) are **not** redistributed.
