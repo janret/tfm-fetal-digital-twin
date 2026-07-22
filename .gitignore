@@ -1,0 +1,27 @@
+.DS_Store
+*.npy
+*.npz
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+.venv-markitdown/
+
+# Compiled libcellmlSolver artifacts
+libcellmlSolver/**/*.so
+libcellmlSolver/**/*.o
+libcellmlSolver/**/*.pyc
+libcellmlSolver/__pycache__/
+libcellmlSolver/Cpp_sources/*.o
+
+# Optimization run artifacts / patient clinical inputs (not redistributed)
+Optimization/results/
+Optimization/logs/
+Optimization/excels/
+Optimization/real_images_*/
+*.xlsx
+*.xls
+
+# Regenerable plots
+tFinal_convergence/tFinal_plots/*.png

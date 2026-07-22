@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<model cmeta:id="Bifurcation_1in_2out_nonlinear1" name="Bifurcation_1in_2out_nonlinear1" xmlns="http://www.cellml.org/cellml/1.1#" xmlns:cellml="http://www.cellml.org/cellml/1.1#" xmlns:cmeta="http://www.cellml.org/metadata/1.0#" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <import xlink:href="Units.cellml">
+        <units name="UnitP" units_ref="UnitP"/>
+        <units name="UnitQ" units_ref="UnitQ"/>
+        <units name="UnitR" units_ref="UnitR"/>
+        <units name="UnitC" units_ref="UnitC"/>
+        <units name="UnitL" units_ref="UnitL"/>
+        <units name="UnitK" units_ref="UnitK"/>
+    </import>
+    <component name="Bifurcation_1in_2out_nonlinear1">
+        <variable name="Pi" public_interface="out" units="UnitP"/>
+        <variable name="Po1" public_interface="in" units="UnitP"/>
+        <variable name="Po2" public_interface="in" units="UnitP"/>
+        <variable name="Qi" public_interface="in" units="UnitQ"/>
+        <variable name="Qo1" public_interface="out" units="UnitQ"/>
+        <variable initial_value="0." name="Qo2" public_interface="out" units="UnitQ"/>
+        <variable name="t" public_interface="in" units="second"/>
+        <variable name="R2" public_interface="in" units="UnitR"/>
+        <variable name="L" public_interface="in" units="UnitL"/>
+        <variable name="Q0o2" public_interface="in" units="UnitQ"/>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+                <eq/>
+                <apply>
+                    <diff/>
+                    <bvar>
+                        <ci>t</ci>
+                    </bvar>
+                    <ci>Qo2</ci>
+                </apply>
+                <apply>
+                    <divide/>
+                    <apply>
+                        <minus/>
+                        <apply>
+                            <minus/>
+                            <ci>Pi</ci>
+                            <ci>Po2</ci>
+                        </apply>
+                        <apply>
+                            <times/>
+                            <ci>R2</ci>
+                            <ci>Qo2</ci>
+                        </apply>
+                    </apply>
+                    <ci>L</ci>
+                </apply>
+            </apply>
+            <apply>
+                <eq/>
+                <ci>Pi</ci>
+                <ci>Po1</ci>
+            </apply>
+            <apply>
+                <eq/>
+                <ci>Qo1</ci>
+                <apply>
+                    <minus/>
+                    <ci>Qi</ci>
+                    <ci>Qo2</ci>
+                </apply>
+            </apply>
+        </math>
+    </component>
+</model>

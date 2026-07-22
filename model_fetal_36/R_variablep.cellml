@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<model cmeta:id="R_variablep" name="R_variablep" xmlns="http://www.cellml.org/cellml/1.1#" xmlns:cellml="http://www.cellml.org/cellml/1.1#" xmlns:cmeta="http://www.cellml.org/metadata/1.0#" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <import xlink:href="Units.cellml">
+        <units name="UnitP" units_ref="UnitP"/>
+        <units name="UnitQ" units_ref="UnitQ"/>
+        <units name="UnitR" units_ref="UnitR"/>
+    </import>
+    <component name="R_variablep">
+        <variable name="Pi" public_interface="out" units="UnitP"/>
+        <variable name="Po" public_interface="in" units="UnitP"/>
+        <variable name="Qi" public_interface="in" units="UnitQ"/>
+        <variable name="Qo" public_interface="out" units="UnitQ"/>
+        <variable name="R" public_interface="out" units="UnitR"/>
+        <variable name="R0" public_interface="in" units="UnitR"/>
+        <variable name="k" public_interface="in" units="dimensionless"/>
+        <variable name="n" public_interface="in" units="dimensionless"/>
+        <variable name="Ps" public_interface="in" units="UnitP"/>
+        <variable name="Pext" public_interface="in" units="UnitP"/>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+                <eq/>
+                <ci>Pi</ci>
+                <apply>
+                    <plus/>
+                    <ci>Po</ci>
+                    <apply>
+                        <times/>
+                        <ci>R</ci>
+                        <ci>Qi</ci>
+                    </apply>
+                </apply>
+            </apply>
+            <apply>
+                <eq/>
+                <ci>Qo</ci>
+                <ci>Qi</ci>
+            </apply>
+            <apply>
+                <eq/>
+                <ci>R</ci>
+                <apply>
+                    <plus/>
+                    <ci>R0</ci>
+                    <apply>
+                        <times/>
+                        <apply>
+                            <divide/>
+                            <ci>k</ci>
+                            <apply>
+                                <plus/>
+                                <cn cellml:units="dimensionless">1</cn>
+                                <apply>
+                                    <exp/>
+                                    <apply>
+                                        <times/>
+                                        <apply>
+                                            <minus/>
+                                            <cn cellml:units="dimensionless">1</cn>
+                                        </apply>
+                                        <apply>
+                                            <minus/>
+                                            <ci>Pext</ci>
+                                            <ci>Ps</ci>
+                                        </apply>
+                                    </apply>
+                                </apply>
+                            </apply>
+                        </apply>
+                        <apply>
+                            <max/>
+                            <apply>
+                                <power/>
+                                <apply>
+                                    <minus/>
+                                    <ci>Pext</ci>
+                                    <ci>Ps</ci>
+                                </apply>
+                                <ci>n</ci>
+                            </apply>
+                            <cn cellml:units="dimensionless">0</cn>
+                        </apply>
+                    </apply>
+                </apply>
+            </apply>
+        </math>
+    </component>
+</model>

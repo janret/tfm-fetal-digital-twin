@@ -1,0 +1,36 @@
+Anatomical Region,Parameter(s),Description,N,SA Variation,Constraint / Notes
+Heart — Chambers,"Vla0, Vra0, Vlv0, Vrv0","Unstressed cavity volumes (LA, RA, LV, RV)",4,±15%,Scaled together
+Heart — Chambers,"p_trise_a, p_trise_v","Tension rise duration factor (atria, ventricles)",2,±20%,
+Heart — Chambers,Lscini,Sarcomere initial contractile element length,1,±20%,
+Heart — Chambers,"Amdead_{la,lv,ra,rv}",Non-contractile mid-wall area (all 4 chambers),4,±15%,Grouped scaling
+Heart — Chambers,"Amref_{la,lv,ra,rv}",Reference mid-wall area (all 4 chambers),4,±15%,Coupled with Vwall
+Heart — Chambers,"Vwall_{la,lv,ra,rv}",Myocardial wall volume (all 4 chambers),4,±15%,Scaled together; coupled with Amref
+Heart — Pulm. Vein,Rla,Resistance from lung to left atrium (pulmonary venous),1,±30%,
+Valves — Annular Area,"Ami, Atr, Aao, Apv","Annular orifice area (mitral, tricuspid, aortic, pulmonary)",4,±20%,Ami ≈ Atr; Aao > Apv (fetal)
+Valves — Geometry,"L_param, B_param",Valve inertance coefficient and Bernoulli coefficient,2,±25%,
+Valves — Min. Inertance,"L_min_{mi,tr,ao,pv,fo}","Minimum valve inertance (mitral, tricuspid, aortic, pulmonary, FO)",5,±25%,
+Shunts — Foramen Ovale,"Kdv_fo, Rdv_fo",Nonlinear coefficient and resistance of DV-to-FO pathway,2,±30%,Rdv_fo neg. corr. with Rda
+Shunts — Ductus Arteriosus,"Rda, Lda, Bda","Resistance, inertance and geometric parameter of DA",3,±30%,Rda neg. corr. with Rdv_fo & Rporv
+Shunts — Ductus Venosus,"Adv, Ldv, Kdv_ra, Rdv_ra","Area, inertance, coefficient and resistance of DV-to-RA pathway",4,±30%,
+Placenta — Resistance,"Rplac, Rplac_prox, Rua",Placental and umbilical artery resistance,3,+100% / −30%,Asymmetric; massive increase scenario
+Placenta — Resistance,Ruv,Umbilical vein resistance,1,±30%,
+Placenta — Compliance,"Cplac, Cfoo, Cuv, Cua","Placental, dummy, umbilical vein and artery compliance",4,±30%,Cfoo is a dummy/placeholder
+Lungs,"Rlung, Clung",Pulmonary vascular resistance and compliance,2,±20–25%,High fetal pulmonary resistance
+Brain — Carotid (L+R),"R_{L,R}_ICA, R_{L,R}_CCA, C_{L,R}_ICA, C_{L,R}_CCA, L_{L,R}_ICA, L_{L,R}_CCA","Internal and common carotid artery R, C, L (bilateral)",12,±40%,Symmetry L/R ±5%
+Brain — Cerebral Bed (L+R),"R_{L,R}_br, C_{L,R}_br, R_{L,R}_br_p",Brain microvascular resistance and compliance (bilateral),6,±30%,Symmetry L/R ±5%
+Upper Limbs (L+R),"R_{L,R}_SC, C_{L,R}_SC, L_{L,R}_SC, R_{L,R}_ub, C_{L,R}_ub, R_{L,R}_ub_p","Subclavian and upper body R, C, L (bilateral)",12,±30%,Symmetry L/R ±5%
+Lower Limbs,"Rfa, Cleg, Rfv","Lower aorta-to-legs resistance, leg compliance and venous resistance",3,±30%,
+Aorta — Ascending,"Raa, Caa, Laa","Resistance, compliance and inertance of ascending aorta",3,±20%,
+Aorta — Descending,"Rdtao, Cao1, Cao2, Rdaao",Descending aorta resistance and compliance segments,4,±20–30%,
+Aorta — Isthmus,"Risthm, Cisthm, Listhm, Bisthm, BdAoA","Isthmus R, C, inertance, and geometric parameters",5,±30%,Coarctation site
+Aorta — Arch,"Rbct, Cbct, Lbct","Brachiocephalic trunk R, C, L",3,±20%,
+Aorta — Arch,"RaAoA, CaAoA, LaAoA","Proximal aortic arch R, C, L",3,±20%,
+Aorta — Arch,"RdAoA, CdAoA, LdAoA","Distal aortic arch R, C, L",3,±30%,
+Pulmonary Artery,"Rpa, Cpa, Lpa, Bmpa","Main pulmonary artery R, C, L and geometric parameter",4,±25%,
+Venous Return,"Rivc, Civc, Rsvc, Csvc",Inferior and superior vena cava R and C,4,±30%,
+Venous Return,"Rivc_ra, Rivc_la",IVC split resistances toward RA and toward FO/LA,2,±30%,Preferential streaming
+Abdomen — Hepatic,"Relg, Rha, Rhv, Che","Hepatic artery, UV-to-hepatic, hepatic vein R and hepatic C",4,±30%,
+Abdomen — Renal,"Rrea, Rrev, Ckid","Renal artery, renal vein R and kidney C",3,±30%,
+Abdomen — Intestinal,"Rmea, Rporv, Cinte","Mesenteric artery, portal vein R and intestinal C",3,±30%,Rporv neg. corr. with Rda
+Coronary,"R0_Coronary, Ps_Coronary, k_Coronary, n_Coronary","Autoregulation: base resistance, setpoint, gain and exponent",4,±25%,"Coupled equation: R(t) = R0·f(Ps,k,n)"
+Coronary,L_R_CCO,LV outflow bifurcation inertance (LV → Aorta + Coronary),1,±25%,

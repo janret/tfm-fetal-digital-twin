@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<model cmeta:id="Bifurcation_3in_1out" name="Bifurcation_3in_1out" xmlns="http://www.cellml.org/cellml/1.1#" xmlns:cellml="http://www.cellml.org/cellml/1.1#" xmlns:cmeta="http://www.cellml.org/metadata/1.0#" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <import xlink:href="Units.cellml">
+        <units name="UnitP" units_ref="UnitP"/>
+        <units name="UnitQ" units_ref="UnitQ"/>
+        <units name="UnitR" units_ref="UnitR"/>
+        <units name="UnitC" units_ref="UnitC"/>
+        <units name="UnitL" units_ref="UnitL"/>
+    </import>
+    <component name="Bifurcation_3in_1out">
+        <variable name="Po" public_interface="in" units="UnitP"/>
+        <variable name="Pi1" public_interface="out" units="UnitP"/>
+        <variable name="Pi2" public_interface="out" units="UnitP"/>
+        <variable name="Pi3" public_interface="out" units="UnitP"/>
+        <variable name="Qo" public_interface="out" units="UnitQ"/>
+        <variable name="Qi1" public_interface="in" units="UnitQ"/>
+        <variable name="Qi2" public_interface="in" units="UnitQ"/>
+        <variable name="Qi3" public_interface="in" units="UnitQ"/>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+                <eq/>
+                <ci>Pi1</ci>
+                <ci>Po</ci>
+            </apply>
+            <apply>
+                <eq/>
+                <ci>Pi2</ci>
+                <ci>Po</ci>
+            </apply>
+            <apply>
+                <eq/>
+                <ci>Pi3</ci>
+                <ci>Po</ci>
+            </apply>
+            <apply>
+                <eq/>
+                <ci>Qo</ci>
+                <apply>
+                    <plus/>
+                    <ci>Qi1</ci>
+                    <ci>Qi2</ci>
+                    <ci>Qi3</ci>
+                </apply>
+            </apply>
+        </math>
+    </component>
+</model>

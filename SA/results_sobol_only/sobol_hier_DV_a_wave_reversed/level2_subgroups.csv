@@ -1,0 +1,23 @@
+Subgroup,ST_mean,ST_std,S1_mean,S1_std,ST_conf_mean,S1_conf_mean,Count,Group
+Arch,,,,,,,9,12. AORTA
+Cerebral,,,,,,,18,6/7. BRAIN (L)
+Compliance,,,,,,,4,4. PLACENTA
+Ductus Art.,,,,,,,3,3. SHUNTS
+Ductus Venosus,,,,,,,4,3. SHUNTS
+Elastance Shape,,,,,,,2,1. HEART
+Foramen Ovale,,,,,,,2,3. SHUNTS
+Geometry,,,,,,,7,12. AORTA
+Heart Property,,,,,,,13,1. HEART
+Lower Limb,,,,,,,3,11. LEGS
+Organs,,,,,,,10,15. ABDOMEN
+Perfusion,,,,,,,5,16. CORONARY
+Pulmonary Vein,,,,,,,1,1. HEART
+Resistance,,,,,,,4,4. PLACENTA
+Systemic Return,,,,,,,6,14. VEINS
+Trunk,,,,,,,4,13. PULM ART
+Unstressed Vol,,,,,,,4,1. HEART
+Upper Limb,,,,,,,12,8/9. ARMS (L)
+Valve Area,,,,,,,4,2. VALVES
+Valve Inertia,,,,,,,5,2. VALVES
+Vasculature,,,,,,,2,5. LUNGS
+Wall,,,,,,,7,12. AORTA

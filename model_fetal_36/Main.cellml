@@ -1,0 +1,1201 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<model cmeta:id="Main" name="Main" xmlns="http://www.cellml.org/cellml/1.1#" xmlns:cellml="http://www.cellml.org/cellml/1.1#" xmlns:cmeta="http://www.cellml.org/metadata/1.0#" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <import xlink:href="Heart_cavities.cellml">
+        <component component_ref="Heart_cavities" name="LA"/>
+    </import>
+    <import xlink:href="Heart_cavities.cellml">
+        <component component_ref="Heart_cavities" name="RA"/>
+    </import>
+    <import xlink:href="Heart_cavities.cellml">
+        <component component_ref="Heart_cavities" name="RV"/>
+    </import>
+    <import xlink:href="Heart_cavities.cellml">
+        <component component_ref="Heart_cavities" name="LV"/>
+    </import>
+    <import xlink:href="RCL.cellml">
+        <component component_ref="RCL" name="AA_RCL"/>
+    </import>
+    <import xlink:href="RCL.cellml">
+        <component component_ref="RCL" name="AAA_RCL"/>
+    </import>
+    <import xlink:href="RCL.cellml">
+        <component component_ref="RCL" name="DAA_RCL"/>
+    </import>
+    <import xlink:href="RCL.cellml">
+        <component component_ref="RCL" name="PA_RCL"/>
+    </import>
+    <import xlink:href="RCL.cellml">
+        <component component_ref="RCL" name="LUNG_RCL"/>
+    </import>
+    <import xlink:href="RCL.cellml">
+        <component component_ref="RCL" name="SVC_RCL"/>
+    </import>
+    <import xlink:href="RCL.cellml">
+        <component component_ref="RCL" name="AO2_RCL"/>
+    </import>
+    <import xlink:href="RCL.cellml">
+        <component component_ref="RCL" name="UV_RCL"/>
+    </import>
+    <import xlink:href="RCL.cellml">
+        <component component_ref="RCL" name="IVC_RCL"/>
+    </import>
+    <import xlink:href="RCL.cellml">
+        <component component_ref="RCL" name="BrachT_RCL"/>
+    </import>
+    <import xlink:href="RCL.cellml">
+        <component component_ref="RCL" name="SubAR_RCL"/>
+    </import>
+    <import xlink:href="RCL.cellml">
+        <component component_ref="RCL" name="ICaroAR_RCL"/>
+    </import>
+    <import xlink:href="RCL.cellml">
+        <component component_ref="RCL" name="ICaroAL_RCL"/>
+    </import>
+    <import xlink:href="RCL.cellml">
+        <component component_ref="RCL" name="SubAL_RCL"/>
+    </import>
+    <import xlink:href="RCL_nonlinear.cellml">
+        <component component_ref="RCL_nonlinear" name="AI_RCL"/>
+    </import>
+    <import xlink:href="RC.cellml">
+        <component component_ref="RC" name="LUNG_RC"/>
+    </import>
+    <import xlink:href="RC.cellml">
+        <component component_ref="RC" name="AO1_RC"/>
+    </import>
+    <import xlink:href="RC.cellml">
+        <component component_ref="RC" name="KID_RC"/>
+    </import>
+    <import xlink:href="RC.cellml">
+        <component component_ref="RC" name="INTE_RC"/>
+    </import>
+    <import xlink:href="RC.cellml">
+        <component component_ref="RC" name="LEG_RC"/>
+    </import>
+    <import xlink:href="RC.cellml">
+        <component component_ref="RC" name="UA_RC"/>
+    </import>
+    <import xlink:href="RC.cellml">
+        <component component_ref="RC" name="PLAC_RC"/>
+    </import>
+    <import xlink:href="RC.cellml">
+        <component component_ref="RC" name="PLAC_RC_prox"/>
+    </import>
+    <import xlink:href="RC.cellml">
+        <component component_ref="RC" name="HE_RC"/>
+    </import>
+    <import xlink:href="RC.cellml">
+        <component component_ref="RC" name="UBR_RC"/>
+    </import>
+    <import xlink:href="RC.cellml">
+        <component component_ref="RC" name="CCaroAR_RC"/>
+    </import>
+    <import xlink:href="RC.cellml">
+        <component component_ref="RC" name="BRR_RC"/>
+    </import>
+    <import xlink:href="RC.cellml">
+        <component component_ref="RC" name="CCaroAL_RC"/>
+    </import>
+    <import xlink:href="RC.cellml">
+        <component component_ref="RC" name="BRL_RC"/>
+    </import>
+    <import xlink:href="RC.cellml">
+        <component component_ref="RC" name="UBL_RC"/>
+    </import>
+    <import xlink:href="R.cellml">
+        <component component_ref="R" name="UBR_R"/>
+    </import>
+    <import xlink:href="R.cellml">
+        <component component_ref="R" name="BRR_R"/>
+    </import>
+    <import xlink:href="R.cellml">
+        <component component_ref="R" name="BRL_R"/>
+    </import>
+    <import xlink:href="R.cellml">
+        <component component_ref="R" name="UBL_R"/>
+    </import>
+    <import xlink:href="R_variablep.cellml">
+        <component component_ref="R_variablep" name="Coronary_R"/>
+    </import>
+    <import xlink:href="Bifurcation_1in_2out.cellml">
+        <component component_ref="Bifurcation_1in_2out" name="Bif_BrachTin_SubAR1out_CCaroAR2out"/>
+    </import>
+    <import xlink:href="Bifurcation_1in_2out.cellml">
+        <component component_ref="Bifurcation_1in_2out" name="Bif_AAin_AAA1out_BrachT2out"/>
+    </import>
+    <import xlink:href="Bifurcation_1in_2out.cellml">
+        <component component_ref="Bifurcation_1in_2out" name="Bif_AAAin_DAA1out_CCaroAL2out"/>
+    </import>
+    <import xlink:href="Bifurcation_1in_2out.cellml">
+        <component component_ref="Bifurcation_1in_2out" name="Bif_DAAin_AI1out_SubAL2out"/>
+    </import>
+    <import xlink:href="Bifurcation_1in_2out.cellml">
+        <component component_ref="Bifurcation_1in_2out" name="Bif_AOin_LEG1out_UA2out"/>
+    </import>
+    <import xlink:href="Bifurcation_1in_2out.cellml">
+        <component component_ref="Bifurcation_1in_2out" name="Bif_LVin_AA1out_Coronary_2out"/>
+    </import>
+    <import xlink:href="Bifurcation_1in_2out_nonlinear.cellml">
+        <component component_ref="Bifurcation_1in_2out_nonlinear" name="Bif_PAin_LUNG1out_DA2out"/>
+    </import>
+    <import xlink:href="Bifurcation_1in_2out_nonlinear1.cellml">
+        <component component_ref="Bifurcation_1in_2out_nonlinear1" name="Bif_UVin_DV1out_HE2out"/>
+    </import>
+    <import xlink:href="Bifurcation_1in_2out_nonlinear2.cellml">
+        <component component_ref="Bifurcation_1in_2out_nonlinear2" name="Bif_IVCin_FO1out_RA2out"/>
+    </import>
+    <import xlink:href="Bifurcation_1in_2out_nonlinear3.cellml">
+        <component component_ref="Bifurcation_1in_2out_nonlinear3" name="Bif_DVin_FO1out_RA2out"/>
+    </import>
+    <import xlink:href="Bifurcation_1in_4out.cellml">
+        <component component_ref="Bifurcation_1in_4out" name="Bif_AOin_AO1out_INTE2out_HE3out_KID4out"/>
+    </import>
+    <import xlink:href="Bifurcation_2in_1out.cellml">
+        <component component_ref="Bifurcation_2in_1out" name="Bif_BRR1in_BRL2in_BRout"/>
+    </import>
+    <import xlink:href="Bifurcation_2in_1out.cellml">
+        <component component_ref="Bifurcation_2in_1out" name="Bif_UBR1in_UBL2in_UBout"/>
+    </import>
+    <import xlink:href="Bifurcation_2in_1out.cellml">
+        <component component_ref="Bifurcation_2in_1out" name="Bif_DA1in_AI2in_AOout"/>
+    </import>
+    <import xlink:href="Bifurcation_2in_1out.cellml">
+        <component component_ref="Bifurcation_2in_1out" name="Bif_BR1in_UB2in_SVCout"/>
+    </import>
+    <import xlink:href="Bifurcation_2in_1out.cellml">
+        <component component_ref="Bifurcation_2in_1out" name="Bif_LUNG1in_FO2in_LAout"/>
+    </import>
+    <import xlink:href="Bifurcation_2in_1out_nonlinear.cellml">
+        <component component_ref="Bifurcation_2in_1out_nonlinear" name="Bif_DV1in_IVC2in_FOout"/>
+    </import>
+    <import xlink:href="Bifurcation_3in_1out.cellml">
+        <component component_ref="Bifurcation_3in_1out" name="Bif_UV1in_INTE2in_AO3in_HEout"/>
+    </import>
+    <import xlink:href="Bifurcation_3in_1out.cellml">
+        <component component_ref="Bifurcation_3in_1out" name="Bif_KID1in_HE2in_LEG3in_IVCout"/>
+    </import>
+    <import xlink:href="Bifurcation_4in_1out.cellml">
+        <component component_ref="Bifurcation_4in_1out" name="Bif_SVC1in_IVC2in_DV3in_Coronary4in_RAout"/>
+    </import>
+    <import xlink:href="Units.cellml">
+        <units name="UnitR" units_ref="UnitR"/>
+        <units name="UnitC" units_ref="UnitC"/>
+        <units name="UnitP" units_ref="UnitP"/>
+        <units name="UnitQ" units_ref="UnitQ"/>
+        <units name="UnitV" units_ref="UnitV"/>
+        <units name="UnitL" units_ref="UnitL"/>
+        <units name="UnitK" units_ref="UnitK"/>
+        <units name="UnitKfo" units_ref="UnitKfo"/>
+        <units name="UnitE" units_ref="UnitE"/>
+        <units name="Unitv" units_ref="Unitv"/>
+        <units name="Unitl" units_ref="Unitl"/>
+        <units name="UnitA" units_ref="UnitA"/>
+        <units name="UnitKxi" units_ref="UnitKxi"/>
+        <units name="UnitLparam" units_ref="UnitLparam"/>
+        <units name="UnitBparam" units_ref="UnitBparam"/>
+        <units name="UnitVel" units_ref="UnitVel"/>
+        <units name="Unitc" units_ref="Unitc"/>
+        <units name="UnitT" units_ref="UnitT"/>
+        <units name="UnitB" units_ref="UnitB"/>
+        <units name="ode_s" units_ref="ode_s"/>
+    </import>
+    <import xlink:href="Parameters.cellml">
+        <component component_ref="Parameters" name="Parameters"/>
+    </import>
+    <component name="environment">
+        <variable name="t" public_interface="out" units="second"/>
+    </component>
+    <connection>
+        <map_components component_1="environment" component_2="LV"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="LA"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="RV"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="RA"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="AA_RCL"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="AAA_RCL"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="DAA_RCL"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="AI_RCL"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="PA_RCL"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="LUNG_RC"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="LUNG_RCL"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="AO1_RC"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="SVC_RCL"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="AO2_RCL"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="KID_RC"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="INTE_RC"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="LEG_RC"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="UA_RC"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="PLAC_RC_prox"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="PLAC_RC"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="UV_RCL"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="HE_RC"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="IVC_RCL"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="BrachT_RCL"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="SubAR_RCL"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="UBR_RC"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="CCaroAR_RC"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="ICaroAR_RCL"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="BRR_RC"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="CCaroAL_RC"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="ICaroAL_RCL"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="BRL_RC"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="SubAL_RCL"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="UBL_RC"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="Bif_DV1in_IVC2in_FOout"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="Bif_BrachTin_SubAR1out_CCaroAR2out"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="Bif_AAin_AAA1out_BrachT2out"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="Bif_AAAin_DAA1out_CCaroAL2out"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="Bif_DAAin_AI1out_SubAL2out"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="Bif_PAin_LUNG1out_DA2out"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="Bif_AOin_AO1out_INTE2out_HE3out_KID4out"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="Bif_AOin_LEG1out_UA2out"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="Bif_UVin_DV1out_HE2out"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="Bif_DVin_FO1out_RA2out"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="Bif_IVCin_FO1out_RA2out"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="environment" component_2="Bif_LVin_AA1out_Coronary_2out"/>
+        <map_variables variable_1="t" variable_2="t"/>
+    </connection>
+    <connection>
+        <map_components component_1="LA" component_2="LV"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="LV" component_2="Bif_LVin_AA1out_Coronary_2out"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="AA_RCL" component_2="Bif_AAin_AAA1out_BrachT2out"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_AAin_AAA1out_BrachT2out" component_2="AAA_RCL"/>
+        <map_variables variable_1="Qo1" variable_2="Qi"/>
+        <map_variables variable_1="Po1" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_AAin_AAA1out_BrachT2out" component_2="BrachT_RCL"/>
+        <map_variables variable_1="Qo2" variable_2="Qi"/>
+        <map_variables variable_1="Po2" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="AAA_RCL" component_2="Bif_AAAin_DAA1out_CCaroAL2out"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_AAAin_DAA1out_CCaroAL2out" component_2="DAA_RCL"/>
+        <map_variables variable_1="Qo1" variable_2="Qi"/>
+        <map_variables variable_1="Po1" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_AAAin_DAA1out_CCaroAL2out" component_2="CCaroAL_RC"/>
+        <map_variables variable_1="Qo2" variable_2="Qi"/>
+        <map_variables variable_1="Po2" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="DAA_RCL" component_2="Bif_DAAin_AI1out_SubAL2out"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_DAAin_AI1out_SubAL2out" component_2="AI_RCL"/>
+        <map_variables variable_1="Qo1" variable_2="Qi"/>
+        <map_variables variable_1="Po1" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="AI_RCL" component_2="Bif_DA1in_AI2in_AOout"/>
+        <map_variables variable_1="Qo" variable_2="Qi2"/>
+        <map_variables variable_1="Po" variable_2="Pi2"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_DAAin_AI1out_SubAL2out" component_2="SubAL_RCL"/>
+        <map_variables variable_1="Qo2" variable_2="Qi"/>
+        <map_variables variable_1="Po2" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="BrachT_RCL" component_2="Bif_BrachTin_SubAR1out_CCaroAR2out"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_BrachTin_SubAR1out_CCaroAR2out" component_2="SubAR_RCL"/>
+        <map_variables variable_1="Qo1" variable_2="Qi"/>
+        <map_variables variable_1="Po1" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_BrachTin_SubAR1out_CCaroAR2out" component_2="CCaroAR_RC"/>
+        <map_variables variable_1="Qo2" variable_2="Qi"/>
+        <map_variables variable_1="Po2" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="SubAR_RCL" component_2="UBR_R"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="UBR_R" component_2="UBR_RC"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="SubAL_RCL" component_2="UBL_R"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="UBL_R" component_2="UBL_RC"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="UBR_RC" component_2="Bif_UBR1in_UBL2in_UBout"/>
+        <map_variables variable_1="Qo" variable_2="Qi1"/>
+        <map_variables variable_1="Po" variable_2="Pi1"/>
+    </connection>
+    <connection>
+        <map_components component_1="UBL_RC" component_2="Bif_UBR1in_UBL2in_UBout"/>
+        <map_variables variable_1="Qo" variable_2="Qi2"/>
+        <map_variables variable_1="Po" variable_2="Pi2"/>
+    </connection>
+    <connection>
+        <map_components component_1="CCaroAR_RC" component_2="ICaroAR_RCL"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="ICaroAR_RCL" component_2="BRR_R"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="BRR_R" component_2="BRR_RC"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="CCaroAL_RC" component_2="ICaroAL_RCL"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="ICaroAL_RCL" component_2="BRL_R"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="BRL_R" component_2="BRL_RC"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="BRR_RC" component_2="Bif_BRR1in_BRL2in_BRout"/>
+        <map_variables variable_1="Qo" variable_2="Qi1"/>
+        <map_variables variable_1="Po" variable_2="Pi1"/>
+    </connection>
+    <connection>
+        <map_components component_1="BRL_RC" component_2="Bif_BRR1in_BRL2in_BRout"/>
+        <map_variables variable_1="Qo" variable_2="Qi2"/>
+        <map_variables variable_1="Po" variable_2="Pi2"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_BRR1in_BRL2in_BRout" component_2="Bif_BR1in_UB2in_SVCout"/>
+        <map_variables variable_1="Qo" variable_2="Qi1"/>
+        <map_variables variable_1="Po" variable_2="Pi1"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_UBR1in_UBL2in_UBout" component_2="Bif_BR1in_UB2in_SVCout"/>
+        <map_variables variable_1="Qo" variable_2="Qi2"/>
+        <map_variables variable_1="Po" variable_2="Pi2"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_BR1in_UB2in_SVCout" component_2="SVC_RCL"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="RA" component_2="RV"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="RV" component_2="PA_RCL"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="PA_RCL" component_2="Bif_PAin_LUNG1out_DA2out"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_PAin_LUNG1out_DA2out" component_2="LUNG_RC"/>
+        <map_variables variable_1="Qo1" variable_2="Qi"/>
+        <map_variables variable_1="Po1" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="LUNG_RC" component_2="LUNG_RCL"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_PAin_LUNG1out_DA2out" component_2="Bif_DA1in_AI2in_AOout"/>
+        <map_variables variable_1="Qo2" variable_2="Qi1"/>
+        <map_variables variable_1="Po2" variable_2="Pi1"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_DA1in_AI2in_AOout" component_2="AO1_RC"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="AO1_RC" component_2="Bif_AOin_AO1out_INTE2out_HE3out_KID4out"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_AOin_AO1out_INTE2out_HE3out_KID4out" component_2="AO2_RCL"/>
+        <map_variables variable_1="Qo1" variable_2="Qi"/>
+        <map_variables variable_1="Po1" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_AOin_AO1out_INTE2out_HE3out_KID4out" component_2="INTE_RC"/>
+        <map_variables variable_1="Qo2" variable_2="Qi"/>
+        <map_variables variable_1="Po2" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_AOin_AO1out_INTE2out_HE3out_KID4out" component_2="Bif_UV1in_INTE2in_AO3in_HEout"/>
+        <map_variables variable_1="Qo3" variable_2="Qi3"/>
+        <map_variables variable_1="Po3" variable_2="Pi3"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_AOin_AO1out_INTE2out_HE3out_KID4out" component_2="KID_RC"/>
+        <map_variables variable_1="Qo4" variable_2="Qi"/>
+        <map_variables variable_1="Po4" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="AO2_RCL" component_2="Bif_AOin_LEG1out_UA2out"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_AOin_LEG1out_UA2out" component_2="LEG_RC"/>
+        <map_variables variable_1="Qo1" variable_2="Qi"/>
+        <map_variables variable_1="Po1" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="LEG_RC" component_2="Bif_KID1in_HE2in_LEG3in_IVCout"/>
+        <map_variables variable_1="Qo" variable_2="Qi3"/>
+        <map_variables variable_1="Po" variable_2="Pi3"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_AOin_LEG1out_UA2out" component_2="UA_RC"/>
+        <map_variables variable_1="Qo2" variable_2="Qi"/>
+        <map_variables variable_1="Po2" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="UA_RC" component_2="PLAC_RC_prox"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="PLAC_RC_prox" component_2="PLAC_RC"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="PLAC_RC" component_2="UV_RCL"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="UV_RCL" component_2="Bif_UVin_DV1out_HE2out"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="Coronary_R" component_2="LV"/>
+        <map_variables variable_1="Pext" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_UVin_DV1out_HE2out" component_2="Bif_UV1in_INTE2in_AO3in_HEout"/>
+        <map_variables variable_1="Qo2" variable_2="Qi1"/>
+        <map_variables variable_1="Po2" variable_2="Pi1"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_UVin_DV1out_HE2out" component_2="Bif_DVin_FO1out_RA2out"/>
+        <map_variables variable_1="Qo1" variable_2="Qi"/>
+        <map_variables variable_1="Po1" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_DVin_FO1out_RA2out" component_2="Bif_SVC1in_IVC2in_DV3in_Coronary4in_RAout"/>
+        <map_variables variable_1="Qo2" variable_2="Qi3"/>
+        <map_variables variable_1="Po2" variable_2="Pi3"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_DVin_FO1out_RA2out" component_2="Bif_DV1in_IVC2in_FOout"/>
+        <map_variables variable_1="Qo1" variable_2="Qi1"/>
+        <map_variables variable_1="Po1" variable_2="Pi1"/>
+        <map_variables variable_1="v1" variable_2="v1"/>
+    </connection>
+    <connection>
+        <map_components component_1="INTE_RC" component_2="Bif_UV1in_INTE2in_AO3in_HEout"/>
+        <map_variables variable_1="Qo" variable_2="Qi2"/>
+        <map_variables variable_1="Po" variable_2="Pi2"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_UV1in_INTE2in_AO3in_HEout" component_2="HE_RC"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="HE_RC" component_2="Bif_KID1in_HE2in_LEG3in_IVCout"/>
+        <map_variables variable_1="Qo" variable_2="Qi2"/>
+        <map_variables variable_1="Po" variable_2="Pi2"/>
+    </connection>
+    <connection>
+        <map_components component_1="KID_RC" component_2="Bif_KID1in_HE2in_LEG3in_IVCout"/>
+        <map_variables variable_1="Qo" variable_2="Qi1"/>
+        <map_variables variable_1="Po" variable_2="Pi1"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_KID1in_HE2in_LEG3in_IVCout" component_2="IVC_RCL"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="IVC_RCL" component_2="Bif_IVCin_FO1out_RA2out"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_IVCin_FO1out_RA2out" component_2="Bif_DV1in_IVC2in_FOout"/>
+        <map_variables variable_1="Qo1" variable_2="Qi2"/>
+        <map_variables variable_1="Po1" variable_2="Pi2"/>
+    </connection>
+    <connection>
+        <map_components component_1="SVC_RCL" component_2="Bif_SVC1in_IVC2in_DV3in_Coronary4in_RAout"/>
+        <map_variables variable_1="Qo" variable_2="Qi1"/>
+        <map_variables variable_1="Po" variable_2="Pi1"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_IVCin_FO1out_RA2out" component_2="Bif_SVC1in_IVC2in_DV3in_Coronary4in_RAout"/>
+        <map_variables variable_1="Qo2" variable_2="Qi2"/>
+        <map_variables variable_1="Po2" variable_2="Pi2"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_SVC1in_IVC2in_DV3in_Coronary4in_RAout" component_2="RA"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="LUNG_RCL" component_2="Bif_LUNG1in_FO2in_LAout"/>
+        <map_variables variable_1="Qo" variable_2="Qi1"/>
+        <map_variables variable_1="Po" variable_2="Pi1"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_DV1in_IVC2in_FOout" component_2="Bif_LUNG1in_FO2in_LAout"/>
+        <map_variables variable_1="Qo" variable_2="Qi2"/>
+        <map_variables variable_1="Po" variable_2="Pi2"/>
+    </connection>
+    <connection>
+        <map_components component_1="Coronary_R" component_2="Bif_SVC1in_IVC2in_DV3in_Coronary4in_RAout"/>
+        <map_variables variable_1="Qo" variable_2="Qi4"/>
+        <map_variables variable_1="Po" variable_2="Pi4"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_LVin_AA1out_Coronary_2out" component_2="AA_RCL"/>
+        <map_variables variable_1="Qo1" variable_2="Qi"/>
+        <map_variables variable_1="Po1" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_LVin_AA1out_Coronary_2out" component_2="Coronary_R"/>
+        <map_variables variable_1="Qo2" variable_2="Qi"/>
+        <map_variables variable_1="Po2" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_LUNG1in_FO2in_LAout" component_2="LA"/>
+        <map_variables variable_1="Qo" variable_2="Qi"/>
+        <map_variables variable_1="Po" variable_2="Pi"/>
+    </connection>
+    <connection>
+        <map_components component_1="Parameters" component_2="LV"/>
+        <map_variables variable_1="Vlv0" variable_2="Vcav0"/>
+        <map_variables variable_1="Vwall_lv" variable_2="Vwall"/>
+        <map_variables variable_1="delay_lv" variable_2="delay"/>
+        <map_variables variable_1="T" variable_2="T"/>
+        <map_variables variable_1="p_tact_v" variable_2="p_tact"/>
+        <map_variables variable_1="p_trise_v" variable_2="p_trise"/>
+        <map_variables variable_1="p_td_v" variable_2="p_td"/>
+        <map_variables variable_1="Lsref" variable_2="Lsref"/>
+        <map_variables variable_1="Lscini" variable_2="Lscini"/>
+        <map_variables variable_1="C0" variable_2="C0"/>
+        <map_variables variable_1="Crest" variable_2="Crest"/>
+        <map_variables variable_1="spas_v" variable_2="spas"/>
+        <map_variables variable_1="sact_v" variable_2="sact"/>
+        <map_variables variable_1="vmax_v" variable_2="vmax"/>
+        <map_variables variable_1="kS_v" variable_2="kS"/>
+        <map_variables variable_1="Amref_lv" variable_2="Amref"/>
+        <map_variables variable_1="Amdead_lv" variable_2="Amdead"/>
+        <map_variables variable_1="Q0foo" variable_2="Q0"/>
+        <map_variables variable_1="Kaovo" variable_2="Kvo"/>
+        <map_variables variable_1="Kaovc_p" variable_2="Kvc_p"/>
+        <map_variables variable_1="Kaovc_n" variable_2="Kvc_n"/>
+        <map_variables variable_1="L_param" variable_2="L_param"/>
+        <map_variables variable_1="L_min_ao" variable_2="L_min"/>
+        <map_variables variable_1="Aao" variable_2="Aann"/>
+        <map_variables variable_1="B_param" variable_2="B_param"/>
+    </connection>
+    <connection>
+        <map_components component_1="Parameters" component_2="RV"/>
+        <map_variables variable_1="Vrv0" variable_2="Vcav0"/>
+        <map_variables variable_1="Vwall_rv" variable_2="Vwall"/>
+        <map_variables variable_1="delay_rv" variable_2="delay"/>
+        <map_variables variable_1="T" variable_2="T"/>
+        <map_variables variable_1="p_tact_v" variable_2="p_tact"/>
+        <map_variables variable_1="p_trise_v" variable_2="p_trise"/>
+        <map_variables variable_1="p_td_v" variable_2="p_td"/>
+        <map_variables variable_1="Lsref" variable_2="Lsref"/>
+        <map_variables variable_1="Lscini" variable_2="Lscini"/>
+        <map_variables variable_1="C0" variable_2="C0"/>
+        <map_variables variable_1="Crest" variable_2="Crest"/>
+        <map_variables variable_1="spas_v" variable_2="spas"/>
+        <map_variables variable_1="sact_v" variable_2="sact"/>
+        <map_variables variable_1="vmax_v" variable_2="vmax"/>
+        <map_variables variable_1="kS_v" variable_2="kS"/>
+        <map_variables variable_1="Amref_rv" variable_2="Amref"/>
+        <map_variables variable_1="Amdead_rv" variable_2="Amdead"/>
+        <map_variables variable_1="Q0foo" variable_2="Q0"/>
+        <map_variables variable_1="Kpvvo" variable_2="Kvo"/>
+        <map_variables variable_1="Kpvvc_p" variable_2="Kvc_p"/>
+        <map_variables variable_1="Kpvvc_n" variable_2="Kvc_n"/>
+        <map_variables variable_1="L_param" variable_2="L_param"/>
+        <map_variables variable_1="L_min_pv" variable_2="L_min"/>
+        <map_variables variable_1="Apv" variable_2="Aann"/>
+        <map_variables variable_1="B_param" variable_2="B_param"/>
+    </connection>
+    <connection>
+        <map_components component_1="Parameters" component_2="LA"/>
+        <map_variables variable_1="Vla0" variable_2="Vcav0"/>
+        <map_variables variable_1="Vwall_la" variable_2="Vwall"/>
+        <map_variables variable_1="delay_la" variable_2="delay"/>
+        <map_variables variable_1="T" variable_2="T"/>
+        <map_variables variable_1="p_tact_a" variable_2="p_tact"/>
+        <map_variables variable_1="p_trise_a" variable_2="p_trise"/>
+        <map_variables variable_1="p_td_a" variable_2="p_td"/>
+        <map_variables variable_1="Lsref" variable_2="Lsref"/>
+        <map_variables variable_1="Lscini" variable_2="Lscini"/>
+        <map_variables variable_1="C0" variable_2="C0"/>
+        <map_variables variable_1="Crest" variable_2="Crest"/>
+        <map_variables variable_1="spas_a" variable_2="spas"/>
+        <map_variables variable_1="sact_a" variable_2="sact"/>
+        <map_variables variable_1="vmax_a" variable_2="vmax"/>
+        <map_variables variable_1="kS_a" variable_2="kS"/>
+        <map_variables variable_1="Amref_la" variable_2="Amref"/>
+        <map_variables variable_1="Amdead_la" variable_2="Amdead"/>
+        <map_variables variable_1="Q0foo" variable_2="Q0"/>
+        <map_variables variable_1="Kmivo" variable_2="Kvo"/>
+        <map_variables variable_1="Kmivc_p" variable_2="Kvc_p"/>
+        <map_variables variable_1="Kmivc_n" variable_2="Kvc_n"/>
+        <map_variables variable_1="L_param" variable_2="L_param"/>
+        <map_variables variable_1="L_min_mi" variable_2="L_min"/>
+        <map_variables variable_1="Ami" variable_2="Aann"/>
+        <map_variables variable_1="B_param" variable_2="B_param"/>
+    </connection>
+    <connection>
+        <map_components component_1="Parameters" component_2="RA"/>
+        <map_variables variable_1="Vra0" variable_2="Vcav0"/>
+        <map_variables variable_1="Vwall_ra" variable_2="Vwall"/>
+        <map_variables variable_1="delay_ra" variable_2="delay"/>
+        <map_variables variable_1="T" variable_2="T"/>
+        <map_variables variable_1="p_tact_a" variable_2="p_tact"/>
+        <map_variables variable_1="p_trise_a" variable_2="p_trise"/>
+        <map_variables variable_1="p_td_a" variable_2="p_td"/>
+        <map_variables variable_1="Lsref" variable_2="Lsref"/>
+        <map_variables variable_1="Lscini" variable_2="Lscini"/>
+        <map_variables variable_1="C0" variable_2="C0"/>
+        <map_variables variable_1="Crest" variable_2="Crest"/>
+        <map_variables variable_1="spas_a" variable_2="spas"/>
+        <map_variables variable_1="sact_a" variable_2="sact"/>
+        <map_variables variable_1="vmax_a" variable_2="vmax"/>
+        <map_variables variable_1="kS_a" variable_2="kS"/>
+        <map_variables variable_1="Amref_ra" variable_2="Amref"/>
+        <map_variables variable_1="Amdead_ra" variable_2="Amdead"/>
+        <map_variables variable_1="Q0foo" variable_2="Q0"/>
+        <map_variables variable_1="Ktrvo" variable_2="Kvo"/>
+        <map_variables variable_1="Ktrvc_p" variable_2="Kvc_p"/>
+        <map_variables variable_1="Ktrvc_n" variable_2="Kvc_n"/>
+        <map_variables variable_1="L_param" variable_2="L_param"/>
+        <map_variables variable_1="L_min_tr" variable_2="L_min"/>
+        <map_variables variable_1="Atr" variable_2="Aann"/>
+        <map_variables variable_1="B_param" variable_2="B_param"/>
+    </connection>
+    <connection>
+        <map_components component_1="AA_RCL" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="Raa"/>
+        <map_variables variable_1="C" variable_2="Caa"/>
+        <map_variables variable_1="L" variable_2="Laa"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+        <map_variables variable_1="Q0o" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="AAA_RCL" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="RaAoA"/>
+        <map_variables variable_1="C" variable_2="CaAoA"/>
+        <map_variables variable_1="L" variable_2="LaAoA"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+        <map_variables variable_1="Q0o" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="DAA_RCL" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="RdAoA"/>
+        <map_variables variable_1="C" variable_2="CdAoA"/>
+        <map_variables variable_1="L" variable_2="LdAoA"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+        <map_variables variable_1="Q0o" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="AI_RCL" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="Risthm"/>
+        <map_variables variable_1="Bhere" variable_2="Bisthm"/>
+        <map_variables variable_1="Bprox" variable_2="BdAoA"/>
+        <map_variables variable_1="C" variable_2="Cisthm"/>
+        <map_variables variable_1="L" variable_2="Listhm"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+        <map_variables variable_1="Q0o" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="BrachT_RCL" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="Rbct"/>
+        <map_variables variable_1="C" variable_2="Cbct"/>
+        <map_variables variable_1="L" variable_2="Lbct"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+        <map_variables variable_1="Q0o" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="SubAR_RCL" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="R_R_SC"/>
+        <map_variables variable_1="C" variable_2="C_R_SC"/>
+        <map_variables variable_1="L" variable_2="L_R_SC"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+        <map_variables variable_1="Q0o" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="UBR_R" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="R_R_ub_p"/>
+    </connection>
+    <connection>
+        <map_components component_1="UBR_RC" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="R_R_ub"/>
+        <map_variables variable_1="C" variable_2="C_R_ub"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="CCaroAR_RC" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="R_R_CCA"/>
+        <map_variables variable_1="C" variable_2="C_R_CCA"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="ICaroAR_RCL" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="R_R_ICA"/>
+        <map_variables variable_1="C" variable_2="C_R_ICA"/>
+        <map_variables variable_1="L" variable_2="L_R_ICA"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+        <map_variables variable_1="Q0o" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="BRR_R" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="R_R_br_p"/>
+    </connection>
+    <connection>
+        <map_components component_1="BRR_RC" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="R_R_br"/>
+        <map_variables variable_1="C" variable_2="C_R_br"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="CCaroAL_RC" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="R_L_CCA"/>
+        <map_variables variable_1="C" variable_2="C_L_CCA"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="ICaroAL_RCL" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="R_L_ICA"/>
+        <map_variables variable_1="C" variable_2="C_L_ICA"/>
+        <map_variables variable_1="L" variable_2="L_L_ICA"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+        <map_variables variable_1="Q0o" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="BRL_R" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="R_L_br_p"/>
+    </connection>
+    <connection>
+        <map_components component_1="BRL_RC" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="R_L_br"/>
+        <map_variables variable_1="C" variable_2="C_L_br"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="SubAL_RCL" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="R_L_SC"/>
+        <map_variables variable_1="C" variable_2="C_L_SC"/>
+        <map_variables variable_1="L" variable_2="L_L_SC"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+        <map_variables variable_1="Q0o" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="UBL_R" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="R_L_ub_p"/>
+    </connection>
+    <connection>
+        <map_components component_1="UBL_RC" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="R_L_ub"/>
+        <map_variables variable_1="C" variable_2="C_L_ub"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="PA_RCL" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="Rpa"/>
+        <map_variables variable_1="C" variable_2="Cpa"/>
+        <map_variables variable_1="L" variable_2="Lpa"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+        <map_variables variable_1="Q0o" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="LUNG_RC" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="Rlung"/>
+        <map_variables variable_1="C" variable_2="Cfoo"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="LUNG_RCL" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="Rla"/>
+        <map_variables variable_1="C" variable_2="Clung"/>
+        <map_variables variable_1="L" variable_2="Lfoo"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+        <map_variables variable_1="Q0o" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="AO1_RC" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="Rdtao"/>
+        <map_variables variable_1="C" variable_2="Cao1"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="AO2_RCL" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="Rdaao"/>
+        <map_variables variable_1="C" variable_2="Cao2"/>
+        <map_variables variable_1="L" variable_2="Lfoo"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+        <map_variables variable_1="Q0o" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="SVC_RCL" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="Rsvc"/>
+        <map_variables variable_1="C" variable_2="Csvc"/>
+        <map_variables variable_1="L" variable_2="Lfoo"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+        <map_variables variable_1="Q0o" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="KID_RC" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="Rrev"/>
+        <map_variables variable_1="C" variable_2="Ckid"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="INTE_RC" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="Rporv"/>
+        <map_variables variable_1="C" variable_2="Cinte"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="LEG_RC" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="Rfv"/>
+        <map_variables variable_1="C" variable_2="Cleg"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="UA_RC" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="Rua"/>
+        <map_variables variable_1="C" variable_2="Cua"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="PLAC_RC_prox" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="Rplac_prox"/>
+        <map_variables variable_1="C" variable_2="Cfoo"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="PLAC_RC" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="Rplac"/>
+        <map_variables variable_1="C" variable_2="Cplac"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="UV_RCL" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="Ruv"/>
+        <map_variables variable_1="C" variable_2="Cuv"/>
+        <map_variables variable_1="L" variable_2="Lfoo"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+        <map_variables variable_1="Q0o" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="IVC_RCL" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="Rivc"/>
+        <map_variables variable_1="C" variable_2="Civc"/>
+        <map_variables variable_1="L" variable_2="Lfoo"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+        <map_variables variable_1="Q0o" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="HE_RC" component_2="Parameters"/>
+        <map_variables variable_1="R" variable_2="Rhv"/>
+        <map_variables variable_1="C" variable_2="Che"/>
+        <map_variables variable_1="P0i" variable_2="P0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="Coronary_R" component_2="Parameters"/>
+        <map_variables variable_1="R0" variable_2="R0_Coronary"/>
+        <map_variables variable_1="k" variable_2="k_Coronary"/>
+        <map_variables variable_1="n" variable_2="n_Coronary"/>
+        <map_variables variable_1="Ps" variable_2="Ps_Coronary"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_PAin_LUNG1out_DA2out" component_2="Parameters"/>
+        <map_variables variable_1="L" variable_2="Lda"/>
+        <map_variables variable_1="R1" variable_2="Rfoo"/>
+        <map_variables variable_1="R2" variable_2="Rda"/>
+        <map_variables variable_1="Bhere" variable_2="Bda"/>
+        <map_variables variable_1="Bprox" variable_2="Bmpa"/>
+        <map_variables variable_1="Q0o" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_AOin_AO1out_INTE2out_HE3out_KID4out" component_2="Parameters"/>
+        <map_variables variable_1="R2" variable_2="Rmea"/>
+        <map_variables variable_1="R3" variable_2="Relg"/>
+        <map_variables variable_1="R4" variable_2="Rrea"/>
+        <map_variables variable_1="L" variable_2="Lfoo"/>
+        <map_variables variable_1="Q0o" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_AOin_LEG1out_UA2out" component_2="Parameters"/>
+        <map_variables variable_1="L" variable_2="Lfoo"/>
+        <map_variables variable_1="R1" variable_2="Rfa"/>
+        <map_variables variable_1="R2" variable_2="Rfoo"/>
+        <map_variables variable_1="Q0o2" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_UVin_DV1out_HE2out" component_2="Parameters"/>
+        <map_variables variable_1="L" variable_2="Lfoo"/>
+        <map_variables variable_1="R2" variable_2="Rha"/>
+        <map_variables variable_1="Q0o2" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_DVin_FO1out_RA2out" component_2="Parameters"/>
+        <map_variables variable_1="L" variable_2="Ldv"/>
+        <map_variables variable_1="R1" variable_2="Rdv_fo"/>
+        <map_variables variable_1="K1" variable_2="Kdv_fo"/>
+        <map_variables variable_1="A1" variable_2="Adv"/>
+        <map_variables variable_1="R2" variable_2="Rdv_ra"/>
+        <map_variables variable_1="K2" variable_2="Kdv_ra"/>
+        <map_variables variable_1="Q0o1" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_IVCin_FO1out_RA2out" component_2="Parameters"/>
+        <map_variables variable_1="L" variable_2="Lfoo"/>
+        <map_variables variable_1="R1" variable_2="Rivc_la"/>
+        <map_variables variable_1="R2" variable_2="Rivc_ra"/>
+        <map_variables variable_1="Q0o2" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_DV1in_IVC2in_FOout" component_2="Parameters"/>
+        <map_variables variable_1="K" variable_2="Kfo"/>
+        <map_variables variable_1="C1" variable_2="Cfoo"/>
+        <map_variables variable_1="C2" variable_2="Cfoo"/>
+        <map_variables variable_1="Q0o" variable_2="Q0foo"/>
+        <map_variables variable_1="P0i1" variable_2="P0foo"/>
+        <map_variables variable_1="P0i2" variable_2="P0foo"/>
+        <map_variables variable_1="Kvo" variable_2="Kfovo"/>
+        <map_variables variable_1="Kvc_p" variable_2="Kfovc_p"/>
+        <map_variables variable_1="Kvc_n" variable_2="Kfovc_n"/>
+        <map_variables variable_1="Aann" variable_2="Afo"/>
+        <map_variables variable_1="L_param" variable_2="L_param"/>
+        <map_variables variable_1="L_min" variable_2="L_min_fo"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_BrachTin_SubAR1out_CCaroAR2out" component_2="Parameters"/>
+        <map_variables variable_1="L" variable_2="L_R_CCA"/>
+        <map_variables variable_1="R1" variable_2="Rfoo"/>
+        <map_variables variable_1="R2" variable_2="Rfoo"/>
+        <map_variables variable_1="Q0o2" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_AAin_AAA1out_BrachT2out" component_2="Parameters"/>
+        <map_variables variable_1="L" variable_2="Lfoo"/>
+        <map_variables variable_1="R1" variable_2="Rfoo"/>
+        <map_variables variable_1="R2" variable_2="Rfoo"/>
+        <map_variables variable_1="Q0o2" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_AAAin_DAA1out_CCaroAL2out" component_2="Parameters"/>
+        <map_variables variable_1="L" variable_2="L_L_CCA"/>
+        <map_variables variable_1="R1" variable_2="Rfoo"/>
+        <map_variables variable_1="R2" variable_2="Rfoo"/>
+        <map_variables variable_1="Q0o2" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_DAAin_AI1out_SubAL2out" component_2="Parameters"/>
+        <map_variables variable_1="L" variable_2="Lfoo"/>
+        <map_variables variable_1="R1" variable_2="Rfoo"/>
+        <map_variables variable_1="R2" variable_2="Rfoo"/>
+        <map_variables variable_1="Q0o2" variable_2="Q0foo"/>
+    </connection>
+    <connection>
+        <map_components component_1="Bif_LVin_AA1out_Coronary_2out" component_2="Parameters"/>
+        <map_variables variable_1="L" variable_2="L_R_CCO"/>
+        <map_variables variable_1="R1" variable_2="Rfoo"/>
+        <map_variables variable_1="R2" variable_2="Rfoo"/>
+        <map_variables variable_1="Q0o2" variable_2="Q0foo"/>
+    </connection>
+</model>

@@ -1,0 +1,16 @@
+Group,ST_mean,ST_std,S1_mean,S1_std,Count
+1. HEART,,,,,20
+11. LEGS,,,,,3
+12. AORTA,,,,,21
+13. PULM ART,,,,,4
+14. VEINS,,,,,6
+15. ABDOMEN,,,,,10
+16. CORONARY,,,,,5
+2. VALVES,,,,,11
+3. SHUNTS,,,,,9
+4. PLACENTA,,,,,8
+5. LUNGS,,,,,2
+6/7. BRAIN (L),,,,,9
+6/7. BRAIN (R),,,,,9
+8/9. ARMS (L),,,,,6
+8/9. ARMS (R),,,,,6

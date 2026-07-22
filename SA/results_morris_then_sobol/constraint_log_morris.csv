@@ -1,0 +1,30 @@
+constraint_type,parameters,detail,group
+RC_coupling,Parameters.RdAoA | Parameters.CdAoA,tau_constant (R*C preserved),12. AORTA
+RC_coupling,Parameters.Rplac | Parameters.Cplac,tau_constant (R*C preserved),4. PLACENTA
+RC_coupling,Parameters.Rplac_prox | Parameters.Cfoo,tau_constant (R*C preserved),4. PLACENTA
+RC_coupling,Parameters.Rua | Parameters.Cua,tau_constant (R*C preserved),4. PLACENTA
+RC_coupling,Parameters.Ruv | Parameters.Cuv,tau_constant (R*C preserved),4. PLACENTA
+RC_coupling,Parameters.Rdaao | Parameters.Cao2,tau_constant (R*C preserved),12. AORTA
+RC_coupling,Parameters.Raa | Parameters.Caa,tau_constant (R*C preserved),12. AORTA
+RC_coupling,Parameters.Rdtao | Parameters.Cao1,tau_constant (R*C preserved),12. AORTA
+RC_coupling,Parameters.Rbct | Parameters.Cbct,tau_constant (R*C preserved),12. AORTA
+RC_coupling,Parameters.RaAoA | Parameters.CaAoA,tau_constant (R*C preserved),12. AORTA
+RC_coupling,Parameters.Rpa | Parameters.Cpa,tau_constant (R*C preserved),13. PULM ART
+RC_coupling,Parameters.Rivc | Parameters.Civc,tau_constant (R*C preserved),14. VEINS
+RC_coupling,Parameters.Rsvc | Parameters.Csvc,tau_constant (R*C preserved),14. VEINS
+scale_together,Parameters.Vla0 | Parameters.Vlv0 | Parameters.Vra0 | Parameters.Vrv0,scaled as one unit (n=4),
+scale_together,Parameters.Vwall_la | Parameters.Vwall_lv | Parameters.Vwall_ra,scaled as one unit (n=3),
+symmetry_LR,Parameters.R_R_ICA | Parameters.R_L_ICA,L≈R (±5.0%),
+symmetry_LR,Parameters.R_R_CCA | Parameters.R_L_CCA,L≈R (±5.0%),
+symmetry_LR,Parameters.C_R_ICA | Parameters.C_L_ICA,L≈R (±5.0%),
+symmetry_LR,Parameters.C_R_CCA | Parameters.C_L_CCA,L≈R (±5.0%),
+symmetry_LR,Parameters.L_R_ICA | Parameters.L_L_ICA,L≈R (±5.0%),
+symmetry_LR,Parameters.L_R_CCA | Parameters.L_L_CCA,L≈R (±5.0%),
+symmetry_LR,Parameters.R_R_SC | Parameters.R_L_SC,L≈R (±5.0%),
+symmetry_LR,Parameters.C_R_SC | Parameters.C_L_SC,L≈R (±5.0%),
+symmetry_LR,Parameters.L_R_SC | Parameters.L_L_SC,L≈R (±5.0%),
+symmetry_LR,Parameters.R_R_ub | Parameters.R_L_ub,L≈R (±5.0%),
+symmetry_LR,Parameters.C_R_ub | Parameters.C_L_ub,L≈R (±5.0%),
+symmetry_LR,Parameters.R_R_ub_p | Parameters.R_L_ub_p,L≈R (±5.0%),
+hierarchy,Parameters.Aao | Parameters.Apv,Parameters.Aao > Parameters.Apv,
+hierarchy,Parameters.Aao | Parameters.Apv,Parameters.Aao > Parameters.Apv,

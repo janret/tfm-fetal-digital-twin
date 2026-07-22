@@ -1,0 +1,110 @@
+==============================
+Parameter Pairing Log
+==============================
+
+--- Paired Parameters (τ constant) ---
+- Parameters.CaAoA <--> Parameters.RaAoA
+- Parameters.Caa <--> Parameters.Raa
+- Parameters.Cao1 <--> Parameters.Rdtao
+- Parameters.Cao2 <--> Parameters.Rdaao
+- Parameters.Cbct <--> Parameters.Rbct
+- Parameters.CdAoA <--> Parameters.RdAoA
+- Parameters.Cfoo <--> Parameters.Rplac_prox
+- Parameters.Civc <--> Parameters.Rivc
+- Parameters.Cpa <--> Parameters.Rpa
+- Parameters.Cplac <--> Parameters.Rplac
+- Parameters.Csvc <--> Parameters.Rsvc
+- Parameters.Cua <--> Parameters.Rua
+- Parameters.Cuv <--> Parameters.Ruv
+
+--- Paired Parameters (Independent R-C) ---
+- Parameters.C_L_CCA <--> Parameters.R_L_CCA
+- Parameters.C_L_ICA <--> Parameters.R_L_ICA
+- Parameters.C_L_SC <--> Parameters.R_L_SC
+- Parameters.C_L_br <--> Parameters.R_L_br
+- Parameters.C_L_ub <--> Parameters.R_L_ub
+- Parameters.C_R_CCA <--> Parameters.R_R_CCA
+- Parameters.C_R_ICA <--> Parameters.R_R_ICA
+- Parameters.C_R_SC <--> Parameters.R_R_SC
+- Parameters.C_R_br <--> Parameters.R_R_br
+- Parameters.C_R_ub <--> Parameters.R_R_ub
+- Parameters.Che <--> Parameters.Rhv
+- Parameters.Cinte <--> Parameters.Rporv
+- Parameters.Ckid <--> Parameters.Rrev
+- Parameters.Cleg <--> Parameters.Rfv
+- Parameters.Clung <--> Parameters.Rla
+
+--- Independent Parameters ---
+- Parameters.Aao
+- Parameters.Adv
+- Parameters.Amdead_la
+- Parameters.Amdead_lv
+- Parameters.Amdead_ra
+- Parameters.Amdead_rv
+- Parameters.Ami
+- Parameters.Amref_la
+- Parameters.Amref_lv
+- Parameters.Amref_ra
+- Parameters.Amref_rv
+- Parameters.Apv
+- Parameters.Atr
+- Parameters.B_param
+- Parameters.BdAoA
+- Parameters.Bda
+- Parameters.Bisthm
+- Parameters.Bmpa
+- Parameters.Cisthm
+- Parameters.Kdv_fo
+- Parameters.Kdv_ra
+- Parameters.L_L_CCA
+- Parameters.L_L_ICA
+- Parameters.L_L_SC
+- Parameters.L_R_CCA
+- Parameters.L_R_CCO
+- Parameters.L_R_ICA
+- Parameters.L_R_SC
+- Parameters.L_min_ao
+- Parameters.L_min_fo
+- Parameters.L_min_mi
+- Parameters.L_min_pv
+- Parameters.L_min_tr
+- Parameters.L_param
+- Parameters.LaAoA
+- Parameters.Laa
+- Parameters.Lbct
+- Parameters.LdAoA
+- Parameters.Lda
+- Parameters.Ldv
+- Parameters.Listhm
+- Parameters.Lpa
+- Parameters.Lscini
+- Parameters.Ps_Coronary
+- Parameters.R0_Coronary
+- Parameters.R_L_br_p
+- Parameters.R_L_ub_p
+- Parameters.R_R_br_p
+- Parameters.R_R_ub_p
+- Parameters.Rda
+- Parameters.Rdv_fo
+- Parameters.Rdv_ra
+- Parameters.Relg
+- Parameters.Rfa
+- Parameters.Rha
+- Parameters.Risthm
+- Parameters.Rivc_la
+- Parameters.Rivc_ra
+- Parameters.Rlung
+- Parameters.Rmea
+- Parameters.Rrea
+- Parameters.Vla0
+- Parameters.Vlv0
+- Parameters.Vra0
+- Parameters.Vrv0
+- Parameters.Vwall_la
+- Parameters.Vwall_lv
+- Parameters.Vwall_ra
+- Parameters.Vwall_rv
+- Parameters.k_Coronary
+- Parameters.n_Coronary
+- Parameters.p_trise_a
+- Parameters.p_trise_v

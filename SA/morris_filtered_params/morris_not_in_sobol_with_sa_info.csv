@@ -1,0 +1,12 @@
+GROUP,SUBGROUP,PARAMETER,DESCRIPTION,CONSTRAINT / RELATIONSHIP,SA VARIATION,NOTES,FOUND_IN_SA_PARAMETERS
+3. SHUNTS,Ductus Venosus,Parameters.Adv,Area Ductus Venosus,,±30%,,YES
+8/9. ARMS (L),Upper Limb,Parameters.L_L_SC,Inertia Subclavian L,Symmetry L/R ±5%,±30%,,YES
+16. CORONARY,Perfusion,Parameters.L_R_CCO,Inertia LV/Coronary Bifurcation,LV outflow bifurcation node (LV→AA+Coronary),±25%,,YES
+8/9. ARMS (R),Upper Limb,Parameters.L_R_SC,Inertia Subclavian R,Symmetry L/R ±5%,±30%,,YES
+12. AORTA,Arch,Parameters.Lbct,Inertia Brachioceph,,±20%,,YES
+3. SHUNTS,Ductus Venosus,Parameters.Ldv,Inertia Ductus Venosus,,±30%,,YES
+1. HEART,Heart Property,Parameters.Lscini,Sarcomere Init Length,,±20%,,YES
+1. HEART,Unstressed Vol,Parameters.Vla0,V0 Left Atrium,"Scale Together (Vla0, Vra0, Vlv0, Vrv0)",±15%,"Scale Together (Vla0, Vra0, Vlv0, Vrv0)",YES
+1. HEART,Unstressed Vol,Parameters.Vlv0,V0 Left Ventricle,"Scale Together (Vla0, Vra0, Vlv0, Vrv0)",±15%,"Scale Together (Vla0, Vra0, Vlv0, Vrv0)",YES
+1. HEART,Unstressed Vol,Parameters.Vra0,V0 Right Atrium,"Scale Together (Vla0, Vra0, Vlv0, Vrv0)",±15%,"Scale Together (Vla0, Vra0, Vlv0, Vrv0)",YES
+1. HEART,Unstressed Vol,Parameters.Vrv0,V0 Right Ventricle,"Scale Together (Vla0, Vra0, Vlv0, Vrv0)",±15%,"Scale Together (Vla0, Vra0, Vlv0, Vrv0)",YES

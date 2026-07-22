@@ -1,0 +1,90 @@
+Logging terminal output to: /Users/janre/Desktop/opencorProcess/R_plac_augmentation/logs/R_plac_augmentation_20260401_124703.log
+WARNING:root:Assimulo not installed... Cannot use the C wrappers, as they require the solver
+0
+Original Placental Resistance: 2.67
+Simulating with 1x Resistance...
+Simulating with 2x Resistance...
+Simulating with 3x Resistance...
+Simulating with 5x Resistance...
+
+================================================================================
+CEREBRAL/PLACENTAL FLOW, CPR, AND CARDIAC OUTPUT (CO) METRICS
+================================================================================
+
+1x Placental Resistance:
+------------------------------------------------------------
+  Cerebral Blood Flow (CBF):          183.68 mL/min
+  Mean Cerebral Pressure:              29.96 mmHg
+  UA Pulsatility Index (PI_UA):        0.942
+  MCA Pulsatility Index (PI_MCA):      1.677
+  Cerebro-placental Ratio (CPR):       1.780
+  Placental Blood Flow:                3.745 mL/s
+  Placental Blood Flow:               224.68 mL/min
+  Left Ventricle Stroke Volume:        2.912 mL
+  Right Ventricle Stroke Volume:       3.343 mL
+  Ventricular Balance (RV/LV):         1.148
+  Left Ventricle CO:                  406.26 mL/min
+  Right Ventricle CO:                 466.47 mL/min
+  Combined Cardiac Output:            872.73 mL/min
+  CBF as % of Combined CO:             21.05 %
+
+  Physiological Validation (Baseline):
+    ⚠ Combined CO outside healthy range (400-600 mL/min)
+    ⚠ Ventricular disproportion detected
+    ✓ CBF fraction of CO in healthy range (15-25%)
+
+2x Placental Resistance:
+------------------------------------------------------------
+  Cerebral Blood Flow (CBF):          182.47 mL/min
+  Mean Cerebral Pressure:              29.55 mmHg
+  UA Pulsatility Index (PI_UA):        1.229
+  MCA Pulsatility Index (PI_MCA):      1.595
+  Cerebro-placental Ratio (CPR):       1.297
+  Placental Blood Flow:                2.684 mL/s
+  Placental Blood Flow:               161.07 mL/min
+  Left Ventricle Stroke Volume:        2.661 mL
+  Right Ventricle Stroke Volume:       3.127 mL
+  Ventricular Balance (RV/LV):         1.175
+  Left Ventricle CO:                  371.27 mL/min
+  Right Ventricle CO:                 436.29 mL/min
+  Combined Cardiac Output:            807.56 mL/min
+  CBF as % of Combined CO:             22.59 %
+
+3x Placental Resistance:
+------------------------------------------------------------
+  Cerebral Blood Flow (CBF):          181.69 mL/min
+  Mean Cerebral Pressure:              29.31 mmHg
+  UA Pulsatility Index (PI_UA):        1.520
+  MCA Pulsatility Index (PI_MCA):      1.547
+  Cerebro-placental Ratio (CPR):       1.017
+  Placental Blood Flow:                2.084 mL/s
+  Placental Blood Flow:               125.05 mL/min
+  Left Ventricle Stroke Volume:        2.518 mL
+  Right Ventricle Stroke Volume:       3.003 mL
+  Ventricular Balance (RV/LV):         1.192
+  Left Ventricle CO:                  351.41 mL/min
+  Right Ventricle CO:                 418.97 mL/min
+  Combined Cardiac Output:            770.38 mL/min
+  CBF as % of Combined CO:             23.58 %
+
+5x Placental Resistance:
+------------------------------------------------------------
+  Cerebral Blood Flow (CBF):          180.77 mL/min
+  Mean Cerebral Pressure:              29.03 mmHg
+  UA Pulsatility Index (PI_UA):        2.115
+  MCA Pulsatility Index (PI_MCA):      1.493
+  Cerebro-placental Ratio (CPR):       0.706
+  Placental Blood Flow:                1.430 mL/s
+  Placental Blood Flow:                85.77 mL/min
+  Left Ventricle Stroke Volume:        2.363 mL
+  Right Ventricle Stroke Volume:       2.866 mL
+  Ventricular Balance (RV/LV):         1.213
+  Left Ventricle CO:                  329.71 mL/min
+  Right Ventricle CO:                 399.88 mL/min
+  Combined Cardiac Output:            729.59 mL/min
+  CBF as % of Combined CO:             24.78 %
+
+================================================================================
+Saved figure: /Users/janre/Desktop/opencorProcess/R_plac_augmentation/plots/ventricle_plots_20260401_124703.png
+Saved figure: /Users/janre/Desktop/opencorProcess/R_plac_augmentation/plots/other_plots_20260401_124703.png
+Restored Placental Resistance: 2.67

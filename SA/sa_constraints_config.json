@@ -1,0 +1,3200 @@
+{
+  "metadata": {
+    "generated_from": "SA_parameters.csv",
+    "total_parameters": 146,
+    "excluded_count": 25
+  },
+  "parameters": {
+    "Parameters.T": {
+      "group": "1. HEART",
+      "subgroup": "Timing",
+      "description": "Cardiac Cycle Period",
+      "variation": {
+        "type": "symmetric",
+        "percent": 10.0,
+        "bounds_multiplier": [
+          0.9,
+          1.1
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.delay_la": {
+      "group": "1. HEART",
+      "subgroup": "Timing",
+      "description": "Delay Left Atrium",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "temporal_ratio",
+          "param": "Parameters.delay_la",
+          "base": "Parameters.T"
+        },
+        {
+          "type": "approximation",
+          "param1": "delay_ra",
+          "param2": "delay_la",
+          "tolerance": 10.0
+        }
+      ]
+    },
+    "Parameters.delay_ra": {
+      "group": "1. HEART",
+      "subgroup": "Timing",
+      "description": "Delay Right Atrium",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "temporal_ratio",
+          "param": "Parameters.delay_ra",
+          "base": "Parameters.T"
+        },
+        {
+          "type": "approximation",
+          "param1": "delay_ra",
+          "param2": "delay_la",
+          "tolerance": 10.0
+        }
+      ]
+    },
+    "Parameters.delay_lv": {
+      "group": "1. HEART",
+      "subgroup": "Timing",
+      "description": "Delay Left Ventricle",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "temporal_ratio",
+          "param": "Parameters.delay_lv",
+          "base": "Parameters.T"
+        },
+        {
+          "type": "approximation",
+          "param1": "delay_rv",
+          "param2": "delay_lv",
+          "tolerance": 10.0
+        }
+      ]
+    },
+    "Parameters.delay_rv": {
+      "group": "1. HEART",
+      "subgroup": "Timing",
+      "description": "Delay Right Ventricle",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "temporal_ratio",
+          "param": "Parameters.delay_rv",
+          "base": "Parameters.T"
+        },
+        {
+          "type": "approximation",
+          "param1": "delay_rv",
+          "param2": "delay_lv",
+          "tolerance": 10.0
+        }
+      ]
+    },
+    "Parameters.sact_a": {
+      "group": "1. HEART",
+      "subgroup": "Activation",
+      "description": "Start Activation Atria",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "temporal_sum_limit",
+          "components": [
+            "Parameters.sact_a",
+            "Parameters.p_tact_a"
+          ],
+          "limit": "Parameters.T"
+        },
+        {
+          "type": "hierarchy",
+          "left": "p_tact_a",
+          "operator": "<",
+          "right": "T"
+        }
+      ]
+    },
+    "Parameters.sact_v": {
+      "group": "1. HEART",
+      "subgroup": "Activation",
+      "description": "Start Activation Ventricles",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "temporal_sum_limit",
+          "components": [
+            "Parameters.sact_v",
+            "Parameters.p_tact_v"
+          ],
+          "limit": "Parameters.T"
+        },
+        {
+          "type": "hierarchy",
+          "left": "p_tact_v",
+          "operator": "<",
+          "right": "T"
+        }
+      ]
+    },
+    "Parameters.p_tact_a": {
+      "group": "1. HEART",
+      "subgroup": "Activation",
+      "description": "Time Activation Atria",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "temporal_sum_limit",
+          "components": [
+            "Parameters.sact_a",
+            "Parameters.p_tact_a"
+          ],
+          "limit": "Parameters.T"
+        },
+        {
+          "type": "hierarchy",
+          "left": "p_tact_a",
+          "operator": "<",
+          "right": "T"
+        }
+      ]
+    },
+    "Parameters.p_tact_v": {
+      "group": "1. HEART",
+      "subgroup": "Activation",
+      "description": "Time Activation Ventricle",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "temporal_sum_limit",
+          "components": [
+            "Parameters.sact_v",
+            "Parameters.p_tact_v"
+          ],
+          "limit": "Parameters.T"
+        },
+        {
+          "type": "hierarchy",
+          "left": "p_tact_v",
+          "operator": "<",
+          "right": "T"
+        }
+      ]
+    },
+    "Parameters.kS_a": {
+      "group": "1. HEART",
+      "subgroup": "Stiffness",
+      "description": "Stiffness Slope Atria",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "Ventricles more stiff than auricules",
+      "constraints": [
+        {
+          "type": "hierarchy",
+          "left": "kS_a",
+          "operator": "<",
+          "right": "kS_v"
+        }
+      ]
+    },
+    "Parameters.kS_v": {
+      "group": "1. HEART",
+      "subgroup": "Stiffness",
+      "description": "Stiffness Slope Ventricle",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "Ventricles more stiff than auricules",
+      "constraints": [
+        {
+          "type": "hierarchy",
+          "left": "kS_v",
+          "operator": ">",
+          "right": "kS_a"
+        }
+      ]
+    },
+    "Parameters.Vla0": {
+      "group": "1. HEART",
+      "subgroup": "Unstressed Vol",
+      "description": "V0 Left Atrium",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Vra0": {
+      "group": "1. HEART",
+      "subgroup": "Unstressed Vol",
+      "description": "V0 Right Atrium",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.Vra0",
+          "counterpart": "Palameters.Vla0",
+          "tolerance_percent": 5.0
+        }
+      ]
+    },
+    "Parameters.Vlv0": {
+      "group": "1. HEART",
+      "subgroup": "Unstressed Vol",
+      "description": "V0 Left Ventricle",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "approximation",
+          "param1": "Vlv0",
+          "param2": "Vrv0",
+          "tolerance": 10.0
+        }
+      ]
+    },
+    "Parameters.Vrv0": {
+      "group": "1. HEART",
+      "subgroup": "Unstressed Vol",
+      "description": "V0 Right Ventricle",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "approximation",
+          "param1": "Vrv0",
+          "param2": "Vlv0",
+          "tolerance": 10.0
+        }
+      ]
+    },
+    "Parameters.p_trise_a": {
+      "group": "1. HEART",
+      "subgroup": "Elastance Shape",
+      "description": "Time Rise Atria",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.p_trise_v": {
+      "group": "1. HEART",
+      "subgroup": "Elastance Shape",
+      "description": "Time Rise Ventricle",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Lscini": {
+      "group": "1. HEART",
+      "subgroup": "Heart Property",
+      "description": "Sarcomere Init Length",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Amdead_la": {
+      "group": "1. HEART",
+      "subgroup": "Heart Property",
+      "description": "Area Dead LA",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "Ha de ser la suma de l'Aria de les valvules",
+      "constraints": [
+        {
+          "type": "sum_equality",
+          "target": "Amdead_la",
+          "parts": [
+            "Ami",
+            "Apv"
+          ]
+        }
+      ]
+    },
+    "Parameters.Amdead_lv": {
+      "group": "1. HEART",
+      "subgroup": "Heart Property",
+      "description": "Area Dead LV",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "sum_equality",
+          "target": "Amdead_lv",
+          "parts": [
+            "Ami",
+            "Aao"
+          ]
+        }
+      ]
+    },
+    "Parameters.Amdead_ra": {
+      "group": "1. HEART",
+      "subgroup": "Heart Property",
+      "description": "Area Dead RA",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "sum_equality",
+          "target": "Amdead_ra",
+          "parts": [
+            "Atri",
+            "Afo"
+          ]
+        }
+      ]
+    },
+    "Parameters.Amdead_rv": {
+      "group": "1. HEART",
+      "subgroup": "Heart Property",
+      "description": "Area Dead RV",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "sum_equality",
+          "target": "Amdead_rv",
+          "parts": [
+            "Atr",
+            "Apv"
+          ]
+        }
+      ]
+    },
+    "Parameters.Amref_la": {
+      "group": "1. HEART",
+      "subgroup": "Heart Property",
+      "description": "Area Ref LA",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Amref_lv": {
+      "group": "1. HEART",
+      "subgroup": "Heart Property",
+      "description": "Area Ref LV",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Amref_ra": {
+      "group": "1. HEART",
+      "subgroup": "Heart Property",
+      "description": "Area Ref RA",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Amref_rv": {
+      "group": "1. HEART",
+      "subgroup": "Heart Property",
+      "description": "Area Ref RV",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Vwall_la": {
+      "group": "1. HEART",
+      "subgroup": "Heart Property",
+      "description": "Wall Volume LA",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "Potser fet un Volum global",
+      "constraints": []
+    },
+    "Parameters.Vwall_lv": {
+      "group": "1. HEART",
+      "subgroup": "Heart Property",
+      "description": "Wall Volume LV",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "Ha d'estar relacionat amb l'Area de referencia",
+      "constraints": []
+    },
+    "Parameters.Vwall_ra": {
+      "group": "1. HEART",
+      "subgroup": "Heart Property",
+      "description": "Wall Volume RA",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Vwall_rv": {
+      "group": "1. HEART",
+      "subgroup": "Heart Property",
+      "description": "Wall Volume RV",
+      "variation": {
+        "type": "symmetric",
+        "percent": 15.0,
+        "bounds_multiplier": [
+          0.85,
+          1.15
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Rla": {
+      "group": "1. HEART",
+      "subgroup": "Pulmonary Vein",
+      "description": "Resistance to LA (Pulm Vein)",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.C0": {
+      "group": "1. HEART",
+      "subgroup": "Constant",
+      "description": "Cardiac Constant",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Ami": {
+      "group": "2. VALVES",
+      "subgroup": "Valve Area",
+      "description": "Area Mitral",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "approximation",
+          "param1": "Ami",
+          "param2": "Atr",
+          "tolerance": 10.0
+        }
+      ]
+    },
+    "Parameters.Atr": {
+      "group": "2. VALVES",
+      "subgroup": "Valve Area",
+      "description": "Area Tricuspid",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "approximation",
+          "param1": "Atr",
+          "param2": "Ami",
+          "tolerance": 10.0
+        }
+      ]
+    },
+    "Parameters.Aao": {
+      "group": "2. VALVES",
+      "subgroup": "Valve Area",
+      "description": "Area Aortic",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "hierarchy",
+          "left": "Aao",
+          "operator": ">",
+          "right": "Apv"
+        }
+      ]
+    },
+    "Parameters.Apv": {
+      "group": "2. VALVES",
+      "subgroup": "Valve Area",
+      "description": "Area Pulmonary",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "hierarchy",
+          "left": "Aao",
+          "operator": ">",
+          "right": "Apv"
+        }
+      ]
+    },
+    "Parameters.L_param": {
+      "group": "4. PLACENTA",
+      "subgroup": "Geom",
+      "description": "Placenta Parameter L",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.B_param": {
+      "group": "4. PLACENTA",
+      "subgroup": "Geom",
+      "description": "Placenta Parameter B",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.L_min_mi": {
+      "group": "2. VALVES",
+      "subgroup": "Valve Inertia",
+      "description": "Inertia Mitral",
+      "variation": {
+        "type": "symmetric",
+        "percent": 25.0,
+        "bounds_multiplier": [
+          0.75,
+          1.25
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.L_min_tr": {
+      "group": "2. VALVES",
+      "subgroup": "Valve Inertia",
+      "description": "Inertia Tricuspid",
+      "variation": {
+        "type": "symmetric",
+        "percent": 25.0,
+        "bounds_multiplier": [
+          0.75,
+          1.25
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.L_min_ao": {
+      "group": "2. VALVES",
+      "subgroup": "Valve Inertia",
+      "description": "Inertia Aortic",
+      "variation": {
+        "type": "symmetric",
+        "percent": 25.0,
+        "bounds_multiplier": [
+          0.75,
+          1.25
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.L_min_pv": {
+      "group": "2. VALVES",
+      "subgroup": "Valve Inertia",
+      "description": "Inertia Pulmonary",
+      "variation": {
+        "type": "symmetric",
+        "percent": 25.0,
+        "bounds_multiplier": [
+          0.75,
+          1.25
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.L_min_fo": {
+      "group": "2. VALVES",
+      "subgroup": "Valve Inertia",
+      "description": "Inertia Foramen Ovale",
+      "variation": {
+        "type": "symmetric",
+        "percent": 25.0,
+        "bounds_multiplier": [
+          0.75,
+          1.25
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Kdv_fo": {
+      "group": "3. SHUNTS",
+      "subgroup": "Foramen Ovale",
+      "description": "Coeff DV to FO",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Rdv_fo": {
+      "group": "3. SHUNTS",
+      "subgroup": "Foramen Ovale",
+      "description": "Resistance DV to FO",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "negative_correlation",
+          "param1": "Parameters.Rdv_fo",
+          "param2": "Rda"
+        }
+      ]
+    },
+    "Parameters.Rporv": {
+      "group": "3. SHUNTS",
+      "subgroup": "Foramen Ovale",
+      "description": "Res. Portal/FO Valve",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "negative_correlation",
+          "param1": "Parameters.Rporv",
+          "param2": "Rda"
+        }
+      ]
+    },
+    "Parameters.Rda": {
+      "group": "3. SHUNTS",
+      "subgroup": "Ductus Art.",
+      "description": "Resistance Ductus Art",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "negative_correlation",
+          "param1": "Parameters.Rda",
+          "param2": "Rdv_fo"
+        }
+      ]
+    },
+    "Parameters.Lda": {
+      "group": "3. SHUNTS",
+      "subgroup": "Ductus Art.",
+      "description": "Inertia Ductus Art",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Bda": {
+      "group": "3. SHUNTS",
+      "subgroup": "Ductus Art.",
+      "description": "Geom Param DA",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Rdaao": {
+      "group": "3. SHUNTS",
+      "subgroup": "Ductus Art.",
+      "description": "Res DA to Aorta",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.RdAoA": {
+      "group": "3. SHUNTS",
+      "subgroup": "Ductus Art.",
+      "description": "Res DA to Aortic Arch",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.CdAoA",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.LdAoA": {
+      "group": "3. SHUNTS",
+      "subgroup": "Ductus Art.",
+      "description": "Inertia DA to Arch",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.CdAoA": {
+      "group": "3. SHUNTS",
+      "subgroup": "Ductus Art.",
+      "description": "Compliance DA/Arch",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.RdAoA",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.BdAoA": {
+      "group": "3. SHUNTS",
+      "subgroup": "Ductus Art.",
+      "description": "Geom DA/Arch",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Adv": {
+      "group": "3. SHUNTS",
+      "subgroup": "Ductus Venosus",
+      "description": "Area Ductus Venosus",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Ldv": {
+      "group": "3. SHUNTS",
+      "subgroup": "Ductus Venosus",
+      "description": "Inertia Ductus Venosus",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Kdv_ra": {
+      "group": "3. SHUNTS",
+      "subgroup": "Ductus Venosus",
+      "description": "Coeff DV to RA",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Rdv_ra": {
+      "group": "3. SHUNTS",
+      "subgroup": "Ductus Venosus",
+      "description": "Res DV to RA",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Rplac": {
+      "group": "4. PLACENTA",
+      "subgroup": "Resistance",
+      "description": "Total Placenta Res",
+      "variation": {
+        "type": "asymmetric",
+        "upper_percent": 100.0,
+        "lower_percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          2.0
+        ]
+      },
+      "exclude": false,
+      "notes": "Massive Increase",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.Cplac",
+        "type": "VESSEL"
+      }
+    },
+    "Parameters.Rplac_prox": {
+      "group": "4. PLACENTA",
+      "subgroup": "Resistance",
+      "description": "Proximal Placenta Res",
+      "variation": {
+        "type": "asymmetric",
+        "upper_percent": 100.0,
+        "lower_percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          2.0
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Rua": {
+      "group": "4. PLACENTA",
+      "subgroup": "Resistance",
+      "description": "Umbilical Artery Res",
+      "variation": {
+        "type": "asymmetric",
+        "upper_percent": 100.0,
+        "lower_percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          2.0
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.Cua",
+        "type": "VESSEL"
+      }
+    },
+    "Parameters.Rfa": {
+      "group": "4. PLACENTA",
+      "subgroup": "Resistance",
+      "description": "Fetal Arterioles Res",
+      "variation": {
+        "type": "asymmetric",
+        "upper_percent": 100.0,
+        "lower_percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          2.0
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Ruv": {
+      "group": "4. PLACENTA",
+      "subgroup": "Resistance",
+      "description": "Umbilical Vein Res",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.Cuv",
+        "type": "VESSEL"
+      }
+    },
+    "Parameters.Cplac": {
+      "group": "4. PLACENTA",
+      "subgroup": "Compliance",
+      "description": "Placenta Compliance",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.Rplac",
+        "type": "VESSEL"
+      }
+    },
+    "Parameters.Cuv": {
+      "group": "4. PLACENTA",
+      "subgroup": "Compliance",
+      "description": "Umbilical Vein Comp",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.Ruv",
+        "type": "VESSEL"
+      }
+    },
+    "Parameters.Cua": {
+      "group": "4. PLACENTA",
+      "subgroup": "Compliance",
+      "description": "Umbilical Artery Comp",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.Rua",
+        "type": "VESSEL"
+      }
+    },
+    "Parameters.Rlung": {
+      "group": "5. LUNGS",
+      "subgroup": "Vasculature",
+      "description": "Lung Resistance",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.Clung",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.Clung": {
+      "group": "5. LUNGS",
+      "subgroup": "Vasculature",
+      "description": "Lung Compliance",
+      "variation": {
+        "type": "symmetric",
+        "percent": 25.0,
+        "bounds_multiplier": [
+          0.75,
+          1.25
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.Rlung",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.R_R_br": {
+      "group": "5. LUNGS",
+      "subgroup": "Bronchial (R)",
+      "description": "Res Bronchial Right",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.C_R_br",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.C_R_br": {
+      "group": "5. LUNGS",
+      "subgroup": "Bronchial (R)",
+      "description": "Comp Bronchial Right",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.R_R_br",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.R_R_br_p": {
+      "group": "5. LUNGS",
+      "subgroup": "Bronchial (R)",
+      "description": "Res Bronchial Prox R",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.R_L_br": {
+      "group": "5. LUNGS",
+      "subgroup": "Bronchial (L)",
+      "description": "Res Bronchial Left",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.C_L_br",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.C_L_br": {
+      "group": "5. LUNGS",
+      "subgroup": "Bronchial (L)",
+      "description": "Comp Bronchial Left",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.R_L_br",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.R_L_br_p": {
+      "group": "5. LUNGS",
+      "subgroup": "Bronchial (L)",
+      "description": "Res Bronchial Prox L",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.R_R_ICA": {
+      "group": "6/7. BRAIN (R)",
+      "subgroup": "Cerebral",
+      "description": "Res Int Carotid Right",
+      "variation": {
+        "type": "symmetric",
+        "percent": 40.0,
+        "bounds_multiplier": [
+          0.6,
+          1.4
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.R_R_ICA",
+          "counterpart": "Palameters.R_R_ICA",
+          "tolerance_percent": 5.0
+        }
+      ],
+      "rc_info": {
+        "pair": "Parameters.C_R_ICA",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.R_R_CCA": {
+      "group": "6/7. BRAIN (R)",
+      "subgroup": "Cerebral",
+      "description": "Res Com Carotid Right",
+      "variation": {
+        "type": "symmetric",
+        "percent": 40.0,
+        "bounds_multiplier": [
+          0.6,
+          1.4
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.R_R_CCA",
+          "counterpart": "Palameters.R_R_CCA",
+          "tolerance_percent": 5.0
+        }
+      ],
+      "rc_info": {
+        "pair": "Parameters.C_R_CCA",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.C_R_ICA": {
+      "group": "6/7. BRAIN (R)",
+      "subgroup": "Cerebral",
+      "description": "Comp Int Carotid Right",
+      "variation": {
+        "type": "symmetric",
+        "percent": 40.0,
+        "bounds_multiplier": [
+          0.6,
+          1.4
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.C_R_ICA",
+          "counterpart": "Palameters.C_R_ICA",
+          "tolerance_percent": 5.0
+        }
+      ],
+      "rc_info": {
+        "pair": "Parameters.R_R_ICA",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.C_R_CCA": {
+      "group": "6/7. BRAIN (R)",
+      "subgroup": "Cerebral",
+      "description": "Comp Com Carotid Right",
+      "variation": {
+        "type": "symmetric",
+        "percent": 40.0,
+        "bounds_multiplier": [
+          0.6,
+          1.4
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.C_R_CCA",
+          "counterpart": "Palameters.C_R_CCA",
+          "tolerance_percent": 5.0
+        }
+      ],
+      "rc_info": {
+        "pair": "Parameters.R_R_CCA",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.L_R_ICA": {
+      "group": "6/7. BRAIN (R)",
+      "subgroup": "Cerebral",
+      "description": "Inertia Int Carotid R",
+      "variation": {
+        "type": "symmetric",
+        "percent": 40.0,
+        "bounds_multiplier": [
+          0.6,
+          1.4
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.L_R_ICA",
+          "counterpart": "Palameters.L_R_ICA",
+          "tolerance_percent": 5.0
+        }
+      ]
+    },
+    "Parameters.L_R_CCO": {
+      "group": "6/7. BRAIN (R)",
+      "subgroup": "Cerebral",
+      "description": "Inertia Com Carotid R",
+      "variation": {
+        "type": "symmetric",
+        "percent": 40.0,
+        "bounds_multiplier": [
+          0.6,
+          1.4
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.L_R_CCO",
+          "counterpart": "Palameters.L_R_CCO",
+          "tolerance_percent": 5.0
+        }
+      ]
+    },
+    "Parameters.R_L_ICA": {
+      "group": "6/7. BRAIN (L)",
+      "subgroup": "Cerebral",
+      "description": "Res Int Carotid Left",
+      "variation": {
+        "type": "symmetric",
+        "percent": 40.0,
+        "bounds_multiplier": [
+          0.6,
+          1.4
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.R_L_ICA",
+          "counterpart": "Palameters.R_L_ICA",
+          "tolerance_percent": 5.0
+        }
+      ],
+      "rc_info": {
+        "pair": "Parameters.C_L_ICA",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.R_L_CCA": {
+      "group": "6/7. BRAIN (L)",
+      "subgroup": "Cerebral",
+      "description": "Res Com Carotid Left",
+      "variation": {
+        "type": "symmetric",
+        "percent": 40.0,
+        "bounds_multiplier": [
+          0.6,
+          1.4
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.R_L_CCA",
+          "counterpart": "Palameters.R_L_CCA",
+          "tolerance_percent": 5.0
+        }
+      ],
+      "rc_info": {
+        "pair": "Parameters.C_L_CCA",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.C_L_ICA": {
+      "group": "6/7. BRAIN (L)",
+      "subgroup": "Cerebral",
+      "description": "Comp Int Carotid Left",
+      "variation": {
+        "type": "symmetric",
+        "percent": 40.0,
+        "bounds_multiplier": [
+          0.6,
+          1.4
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.C_L_ICA",
+          "counterpart": "Palameters.C_L_ICA",
+          "tolerance_percent": 5.0
+        }
+      ],
+      "rc_info": {
+        "pair": "Parameters.R_L_ICA",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.C_L_CCA": {
+      "group": "6/7. BRAIN (L)",
+      "subgroup": "Cerebral",
+      "description": "Comp Com Carotid Left",
+      "variation": {
+        "type": "symmetric",
+        "percent": 40.0,
+        "bounds_multiplier": [
+          0.6,
+          1.4
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.C_L_CCA",
+          "counterpart": "Palameters.C_L_CCA",
+          "tolerance_percent": 5.0
+        }
+      ],
+      "rc_info": {
+        "pair": "Parameters.R_L_CCA",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.L_L_ICA": {
+      "group": "6/7. BRAIN (L)",
+      "subgroup": "Cerebral",
+      "description": "Inertia Int Carotid L",
+      "variation": {
+        "type": "symmetric",
+        "percent": 40.0,
+        "bounds_multiplier": [
+          0.6,
+          1.4
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.L_L_ICA",
+          "counterpart": "Palameters.L_L_ICA",
+          "tolerance_percent": 5.0
+        }
+      ]
+    },
+    "Parameters.L_L_CCA": {
+      "group": "6/7. BRAIN (L)",
+      "subgroup": "Cerebral",
+      "description": "Inertia Com Carotid L",
+      "variation": {
+        "type": "symmetric",
+        "percent": 40.0,
+        "bounds_multiplier": [
+          0.6,
+          1.4
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.L_L_CCA",
+          "counterpart": "Palameters.L_L_CCA",
+          "tolerance_percent": 5.0
+        }
+      ]
+    },
+    "Parameters.R_R_SC": {
+      "group": "8/9. ARMS (R)",
+      "subgroup": "Upper Limb",
+      "description": "Res Subclavian Right",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.R_R_SC",
+          "counterpart": "Palameters.R_R_SC",
+          "tolerance_percent": 5.0
+        }
+      ],
+      "rc_info": {
+        "pair": "Parameters.C_R_SC",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.C_R_SC": {
+      "group": "8/9. ARMS (R)",
+      "subgroup": "Upper Limb",
+      "description": "Comp Subclavian Right",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.C_R_SC",
+          "counterpart": "Palameters.C_R_SC",
+          "tolerance_percent": 5.0
+        }
+      ],
+      "rc_info": {
+        "pair": "Parameters.R_R_SC",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.L_R_SC": {
+      "group": "8/9. ARMS (R)",
+      "subgroup": "Upper Limb",
+      "description": "Inertia Subclavian R",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.L_R_SC",
+          "counterpart": "Palameters.L_R_SC",
+          "tolerance_percent": 5.0
+        }
+      ]
+    },
+    "Parameters.R_R_ub": {
+      "group": "8/9. ARMS (R)",
+      "subgroup": "Upper Limb",
+      "description": "Res Upper Body R",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.R_R_ub",
+          "counterpart": "Palameters.R_R_ub",
+          "tolerance_percent": 5.0
+        }
+      ],
+      "rc_info": {
+        "pair": "Parameters.C_R_ub",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.C_R_ub": {
+      "group": "8/9. ARMS (R)",
+      "subgroup": "Upper Limb",
+      "description": "Comp Upper Body R",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.C_R_ub",
+          "counterpart": "Palameters.C_R_ub",
+          "tolerance_percent": 5.0
+        }
+      ],
+      "rc_info": {
+        "pair": "Parameters.R_R_ub",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.R_R_ub_p": {
+      "group": "8/9. ARMS (R)",
+      "subgroup": "Upper Limb",
+      "description": "Res UB Proximal R",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.R_R_ub_p",
+          "counterpart": "Palameters.R_R_ub_p",
+          "tolerance_percent": 5.0
+        }
+      ]
+    },
+    "Parameters.R_L_SC": {
+      "group": "8/9. ARMS (L)",
+      "subgroup": "Upper Limb",
+      "description": "Res Subclavian Left",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.R_L_SC",
+          "counterpart": "Palameters.R_L_SC",
+          "tolerance_percent": 5.0
+        }
+      ],
+      "rc_info": {
+        "pair": "Parameters.C_L_SC",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.C_L_SC": {
+      "group": "8/9. ARMS (L)",
+      "subgroup": "Upper Limb",
+      "description": "Comp Subclavian Left",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.C_L_SC",
+          "counterpart": "Palameters.C_L_SC",
+          "tolerance_percent": 5.0
+        }
+      ],
+      "rc_info": {
+        "pair": "Parameters.R_L_SC",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.L_L_SC": {
+      "group": "8/9. ARMS (L)",
+      "subgroup": "Upper Limb",
+      "description": "Inertia Subclavian L",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.L_L_SC",
+          "counterpart": "Palameters.L_L_SC",
+          "tolerance_percent": 5.0
+        }
+      ]
+    },
+    "Parameters.R_L_ub": {
+      "group": "8/9. ARMS (L)",
+      "subgroup": "Upper Limb",
+      "description": "Res Upper Body L",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.R_L_ub",
+          "counterpart": "Palameters.R_L_ub",
+          "tolerance_percent": 5.0
+        }
+      ],
+      "rc_info": {
+        "pair": "Parameters.C_L_ub",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.C_L_ub": {
+      "group": "8/9. ARMS (L)",
+      "subgroup": "Upper Limb",
+      "description": "Comp Upper Body L",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.C_L_ub",
+          "counterpart": "Palameters.C_L_ub",
+          "tolerance_percent": 5.0
+        }
+      ],
+      "rc_info": {
+        "pair": "Parameters.R_L_ub",
+        "type": "ORGAN"
+      }
+    },
+    "Parameters.R_L_ub_p": {
+      "group": "8/9. ARMS (L)",
+      "subgroup": "Upper Limb",
+      "description": "Res UB Proximal L",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [
+        {
+          "type": "symmetry",
+          "target": "Parameters.R_L_ub_p",
+          "counterpart": "Palameters.R_L_ub_p",
+          "tolerance_percent": 5.0
+        }
+      ]
+    },
+    "Parameters.Relg": {
+      "group": "11. LEGS",
+      "subgroup": "Lower Limb",
+      "description": "Res Legs",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Cleg": {
+      "group": "11. LEGS",
+      "subgroup": "Lower Limb",
+      "description": "Comp Legs",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Listhm": {
+      "group": "12. AORTA",
+      "subgroup": "Geometry",
+      "description": "Length Isthmus",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Risthm": {
+      "group": "12. AORTA",
+      "subgroup": "Geometry",
+      "description": "Res Isthmus",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.Cisthm",
+        "type": "VESSEL"
+      }
+    },
+    "Parameters.Cisthm": {
+      "group": "12. AORTA",
+      "subgroup": "Geometry",
+      "description": "Comp Isthmus",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.Risthm",
+        "type": "VESSEL"
+      }
+    },
+    "Parameters.Bisthm": {
+      "group": "12. AORTA",
+      "subgroup": "Geometry",
+      "description": "Geom Isthmus",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Raa": {
+      "group": "12. AORTA",
+      "subgroup": "Wall",
+      "description": "Res Ascending Aorta",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.Caa",
+        "type": "VESSEL"
+      }
+    },
+    "Parameters.Caa": {
+      "group": "12. AORTA",
+      "subgroup": "Wall",
+      "description": "Comp Ascending Aorta",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.Raa",
+        "type": "VESSEL"
+      }
+    },
+    "Parameters.Laa": {
+      "group": "12. AORTA",
+      "subgroup": "Wall",
+      "description": "Inertia Asc Aorta",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Cao1": {
+      "group": "12. AORTA",
+      "subgroup": "Wall",
+      "description": "Comp Aorta 1",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Cao2": {
+      "group": "12. AORTA",
+      "subgroup": "Wall",
+      "description": "Comp Aorta 2",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Rdtao": {
+      "group": "12. AORTA",
+      "subgroup": "Wall",
+      "description": "Res Desc Aorta",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Rbct": {
+      "group": "12. AORTA",
+      "subgroup": "Arch",
+      "description": "Res Brachiocephalic",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.Cbct",
+        "type": "VESSEL"
+      }
+    },
+    "Parameters.Cbct": {
+      "group": "12. AORTA",
+      "subgroup": "Arch",
+      "description": "Comp Brachiocephalic",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.Rbct",
+        "type": "VESSEL"
+      }
+    },
+    "Parameters.Lbct": {
+      "group": "12. AORTA",
+      "subgroup": "Arch",
+      "description": "Inertia Brachioceph",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.RaAoA": {
+      "group": "12. AORTA",
+      "subgroup": "Arch",
+      "description": "Res Aortic Arch A",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.CaAoA",
+        "type": "VESSEL"
+      }
+    },
+    "Parameters.CaAoA": {
+      "group": "12. AORTA",
+      "subgroup": "Arch",
+      "description": "Comp Aortic Arch A",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.RaAoA",
+        "type": "VESSEL"
+      }
+    },
+    "Parameters.LaAoA": {
+      "group": "12. AORTA",
+      "subgroup": "Arch",
+      "description": "Inertia Aortic Arch A",
+      "variation": {
+        "type": "symmetric",
+        "percent": 20.0,
+        "bounds_multiplier": [
+          0.8,
+          1.2
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Rpa": {
+      "group": "13. PULM ART",
+      "subgroup": "Trunk",
+      "description": "Res Pulmonary Art",
+      "variation": {
+        "type": "symmetric",
+        "percent": 25.0,
+        "bounds_multiplier": [
+          0.75,
+          1.25
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.Cpa",
+        "type": "VESSEL"
+      }
+    },
+    "Parameters.Cpa": {
+      "group": "13. PULM ART",
+      "subgroup": "Trunk",
+      "description": "Comp Pulmonary Art",
+      "variation": {
+        "type": "symmetric",
+        "percent": 25.0,
+        "bounds_multiplier": [
+          0.75,
+          1.25
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.Rpa",
+        "type": "VESSEL"
+      }
+    },
+    "Parameters.Lpa": {
+      "group": "13. PULM ART",
+      "subgroup": "Trunk",
+      "description": "Inertia Pulmonary Art",
+      "variation": {
+        "type": "symmetric",
+        "percent": 25.0,
+        "bounds_multiplier": [
+          0.75,
+          1.25
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Bmpa": {
+      "group": "13. PULM ART",
+      "subgroup": "Trunk",
+      "description": "Geom Main Pulm Art",
+      "variation": {
+        "type": "symmetric",
+        "percent": 25.0,
+        "bounds_multiplier": [
+          0.75,
+          1.25
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Rivc": {
+      "group": "14. VEINS",
+      "subgroup": "Systemic Return",
+      "description": "Res Inf Vena Cava",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.Civc",
+        "type": "VESSEL"
+      }
+    },
+    "Parameters.Civc": {
+      "group": "14. VEINS",
+      "subgroup": "Systemic Return",
+      "description": "Comp Inf Vena Cava",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.Rivc",
+        "type": "VESSEL"
+      }
+    },
+    "Parameters.Rsvc": {
+      "group": "14. VEINS",
+      "subgroup": "Systemic Return",
+      "description": "Res Sup Vena Cava",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.Csvc",
+        "type": "VESSEL"
+      }
+    },
+    "Parameters.Csvc": {
+      "group": "14. VEINS",
+      "subgroup": "Systemic Return",
+      "description": "Comp Sup Vena Cava",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.Rsvc",
+        "type": "VESSEL"
+      }
+    },
+    "Parameters.Rfv": {
+      "group": "14. VEINS",
+      "subgroup": "Systemic Return",
+      "description": "Res Femoral Vein",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Rivc_ra": {
+      "group": "14. VEINS",
+      "subgroup": "Systemic Return",
+      "description": "Res IVC to RA",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Rivc_la": {
+      "group": "14. VEINS",
+      "subgroup": "Systemic Return",
+      "description": "Res IVC to LA?",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Rrev": {
+      "group": "15. ABDOMEN",
+      "subgroup": "Organs",
+      "description": "Res Renal Vein",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Rha": {
+      "group": "15. ABDOMEN",
+      "subgroup": "Organs",
+      "description": "Res Hepatic Artery",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Rhv": {
+      "group": "15. ABDOMEN",
+      "subgroup": "Organs",
+      "description": "Res Hepatic Vein",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Che": {
+      "group": "15. ABDOMEN",
+      "subgroup": "Organs",
+      "description": "Comp Hepatic?",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Rrea": {
+      "group": "15. ABDOMEN",
+      "subgroup": "Organs",
+      "description": "Res Renal Artery",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Ckid": {
+      "group": "15. ABDOMEN",
+      "subgroup": "Organs",
+      "description": "Comp Kidney",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Rmea": {
+      "group": "15. ABDOMEN",
+      "subgroup": "Organs",
+      "description": "Res Mesenteric Art",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.Cinte": {
+      "group": "15. ABDOMEN",
+      "subgroup": "Organs",
+      "description": "Comp Intestine",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": []
+    },
+    "Parameters.R0_Coronary": {
+      "group": "16. CORONARY",
+      "subgroup": "Perfusion",
+      "description": "Res Coronary 0",
+      "variation": {
+        "type": "symmetric",
+        "percent": 25.0,
+        "bounds_multiplier": [
+          0.75,
+          1.25
+        ]
+      },
+      "exclude": false,
+      "notes": "R(t) = R0 * f(Ps, k, n)",
+      "constraints": []
+    },
+    "Parameters.Ps_Coronary": {
+      "group": "16. CORONARY",
+      "subgroup": "Perfusion",
+      "description": "P Setpoint Coronary",
+      "variation": {
+        "type": "symmetric",
+        "percent": 25.0,
+        "bounds_multiplier": [
+          0.75,
+          1.25
+        ]
+      },
+      "exclude": false,
+      "notes": "All 4 params tied",
+      "constraints": []
+    },
+    "Parameters.k_Coronary": {
+      "group": "16. CORONARY",
+      "subgroup": "Perfusion",
+      "description": "Gain Coronary",
+      "variation": {
+        "type": "symmetric",
+        "percent": 25.0,
+        "bounds_multiplier": [
+          0.75,
+          1.25
+        ]
+      },
+      "exclude": false,
+      "notes": "All 4 params tied",
+      "constraints": []
+    },
+    "Parameters.n_Coronary": {
+      "group": "16. CORONARY",
+      "subgroup": "Perfusion",
+      "description": "Exp Coronary",
+      "variation": {
+        "type": "symmetric",
+        "percent": 25.0,
+        "bounds_multiplier": [
+          0.75,
+          1.25
+        ]
+      },
+      "exclude": false,
+      "notes": "All 4 params tied",
+      "constraints": []
+    },
+    "Parameters.Cfoo": {
+      "group": "4. PLACENTA",
+      "subgroup": "Compliance",
+      "description": "Proximal Compliance",
+      "variation": {
+        "type": "symmetric",
+        "percent": 30.0,
+        "bounds_multiplier": [
+          0.7,
+          1.3
+        ]
+      },
+      "exclude": false,
+      "notes": "",
+      "constraints": [],
+      "rc_info": {
+        "pair": "Parameters.Rplac_prox",
+        "type": "VESSEL"
+      }
+    }
+  },
+  "global_constraints": {
+    "symmetry": [
+      {
+        "p1": "Parameters.Vra0",
+        "p2": "Palameters.Vla0",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.R_R_ICA",
+        "p2": "Palameters.R_R_ICA",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.R_R_CCA",
+        "p2": "Palameters.R_R_CCA",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.C_R_ICA",
+        "p2": "Palameters.C_R_ICA",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.C_R_CCA",
+        "p2": "Palameters.C_R_CCA",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.L_R_ICA",
+        "p2": "Palameters.L_R_ICA",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.L_R_CCO",
+        "p2": "Palameters.L_R_CCO",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.R_L_ICA",
+        "p2": "Palameters.R_L_ICA",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.R_L_CCA",
+        "p2": "Palameters.R_L_CCA",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.C_L_ICA",
+        "p2": "Palameters.C_L_ICA",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.C_L_CCA",
+        "p2": "Palameters.C_L_CCA",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.L_L_ICA",
+        "p2": "Palameters.L_L_ICA",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.L_L_CCA",
+        "p2": "Palameters.L_L_CCA",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.R_R_SC",
+        "p2": "Palameters.R_R_SC",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.C_R_SC",
+        "p2": "Palameters.C_R_SC",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.L_R_SC",
+        "p2": "Palameters.L_R_SC",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.R_R_ub",
+        "p2": "Palameters.R_R_ub",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.C_R_ub",
+        "p2": "Palameters.C_R_ub",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.R_R_ub_p",
+        "p2": "Palameters.R_R_ub_p",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.R_L_SC",
+        "p2": "Palameters.R_L_SC",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.C_L_SC",
+        "p2": "Palameters.C_L_SC",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.L_L_SC",
+        "p2": "Palameters.L_L_SC",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.R_L_ub",
+        "p2": "Palameters.R_L_ub",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.C_L_ub",
+        "p2": "Palameters.C_L_ub",
+        "tolerance": 5.0
+      },
+      {
+        "p1": "Parameters.R_L_ub_p",
+        "p2": "Palameters.R_L_ub_p",
+        "tolerance": 5.0
+      }
+    ],
+    "rc_pairs": [
+      {
+        "R": "Parameters.RdAoA",
+        "C": "Parameters.CdAoA",
+        "type": "ORGAN"
+      },
+      {
+        "R": "Parameters.Rplac",
+        "C": "Parameters.Cplac",
+        "type": "VESSEL"
+      },
+      {
+        "R": "Parameters.Rua",
+        "C": "Parameters.Cua",
+        "type": "VESSEL"
+      },
+      {
+        "R": "Parameters.Ruv",
+        "C": "Parameters.Cuv",
+        "type": "VESSEL"
+      },
+      {
+        "R": "Parameters.Rlung",
+        "C": "Parameters.Clung",
+        "type": "ORGAN"
+      },
+      {
+        "R": "Parameters.R_R_br",
+        "C": "Parameters.C_R_br",
+        "type": "ORGAN"
+      },
+      {
+        "R": "Parameters.R_L_br",
+        "C": "Parameters.C_L_br",
+        "type": "ORGAN"
+      },
+      {
+        "R": "Parameters.R_R_ICA",
+        "C": "Parameters.C_R_ICA",
+        "type": "ORGAN"
+      },
+      {
+        "R": "Parameters.R_R_CCA",
+        "C": "Parameters.C_R_CCA",
+        "type": "ORGAN"
+      },
+      {
+        "R": "Parameters.R_L_ICA",
+        "C": "Parameters.C_L_ICA",
+        "type": "ORGAN"
+      },
+      {
+        "R": "Parameters.R_L_CCA",
+        "C": "Parameters.C_L_CCA",
+        "type": "ORGAN"
+      },
+      {
+        "R": "Parameters.R_R_SC",
+        "C": "Parameters.C_R_SC",
+        "type": "ORGAN"
+      },
+      {
+        "R": "Parameters.R_R_ub",
+        "C": "Parameters.C_R_ub",
+        "type": "ORGAN"
+      },
+      {
+        "R": "Parameters.R_L_SC",
+        "C": "Parameters.C_L_SC",
+        "type": "ORGAN"
+      },
+      {
+        "R": "Parameters.R_L_ub",
+        "C": "Parameters.C_L_ub",
+        "type": "ORGAN"
+      },
+      {
+        "R": "Parameters.Risthm",
+        "C": "Parameters.Cisthm",
+        "type": "VESSEL"
+      },
+      {
+        "R": "Parameters.Raa",
+        "C": "Parameters.Caa",
+        "type": "VESSEL"
+      },
+      {
+        "R": "Parameters.Rbct",
+        "C": "Parameters.Cbct",
+        "type": "VESSEL"
+      },
+      {
+        "R": "Parameters.RaAoA",
+        "C": "Parameters.CaAoA",
+        "type": "VESSEL"
+      },
+      {
+        "R": "Parameters.Rpa",
+        "C": "Parameters.Cpa",
+        "type": "VESSEL"
+      },
+      {
+        "R": "Parameters.Rivc",
+        "C": "Parameters.Civc",
+        "type": "VESSEL"
+      },
+      {
+        "R": "Parameters.Rsvc",
+        "C": "Parameters.Csvc",
+        "type": "VESSEL"
+      }
+    ],
+    "temporal_sum_limit": [
+      {
+        "type": "temporal_sum_limit",
+        "components": [
+          "Parameters.sact_a",
+          "Parameters.p_tact_a"
+        ],
+        "limit": "Parameters.T"
+      },
+      {
+        "type": "temporal_sum_limit",
+        "components": [
+          "Parameters.sact_v",
+          "Parameters.p_tact_v"
+        ],
+        "limit": "Parameters.T"
+      },
+      {
+        "type": "temporal_sum_limit",
+        "components": [
+          "Parameters.sact_a",
+          "Parameters.p_tact_a"
+        ],
+        "limit": "Parameters.T"
+      },
+      {
+        "type": "temporal_sum_limit",
+        "components": [
+          "Parameters.sact_v",
+          "Parameters.p_tact_v"
+        ],
+        "limit": "Parameters.T"
+      }
+    ],
+    "hierarchy": [
+      {
+        "type": "hierarchy",
+        "left": "p_tact_a",
+        "operator": "<",
+        "right": "T"
+      },
+      {
+        "type": "hierarchy",
+        "left": "p_tact_v",
+        "operator": "<",
+        "right": "T"
+      },
+      {
+        "type": "hierarchy",
+        "left": "p_tact_a",
+        "operator": "<",
+        "right": "T"
+      },
+      {
+        "type": "hierarchy",
+        "left": "p_tact_v",
+        "operator": "<",
+        "right": "T"
+      },
+      {
+        "type": "hierarchy",
+        "left": "kS_a",
+        "operator": "<",
+        "right": "kS_v"
+      },
+      {
+        "type": "hierarchy",
+        "left": "kS_v",
+        "operator": ">",
+        "right": "kS_a"
+      },
+      {
+        "type": "hierarchy",
+        "left": "Aao",
+        "operator": ">",
+        "right": "Apv"
+      },
+      {
+        "type": "hierarchy",
+        "left": "Aao",
+        "operator": ">",
+        "right": "Apv"
+      }
+    ],
+    "sum_equality": [
+      {
+        "type": "sum_equality",
+        "target": "Amdead_la",
+        "parts": [
+          "Ami",
+          "Apv"
+        ]
+      },
+      {
+        "type": "sum_equality",
+        "target": "Amdead_lv",
+        "parts": [
+          "Ami",
+          "Aao"
+        ]
+      },
+      {
+        "type": "sum_equality",
+        "target": "Amdead_ra",
+        "parts": [
+          "Atri",
+          "Afo"
+        ]
+      },
+      {
+        "type": "sum_equality",
+        "target": "Amdead_rv",
+        "parts": [
+          "Atr",
+          "Apv"
+        ]
+      }
+    ],
+    "equality": [],
+    "negative_correlation": [
+      {
+        "p1": "Parameters.Rdv_fo",
+        "p2": "Rda"
+      },
+      {
+        "p1": "Parameters.Rporv",
+        "p2": "Rda"
+      },
+      {
+        "p1": "Parameters.Rda",
+        "p2": "Rdv_fo"
+      }
+    ]
+  }
+}

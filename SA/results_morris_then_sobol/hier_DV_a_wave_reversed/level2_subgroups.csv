@@ -1,0 +1,26 @@
+Subgroup,Group,mu_star_avg,sigma_avg,mu_star_normalized,sigma_normalized,n_params
+Unstressed Vol,1. HEART,0.0,0.0,0.0,0.0,4
+Elastance Shape,1. HEART,0.0,0.0,0.0,0.0,2
+Heart Property,1. HEART,0.0,0.0,0.0,0.0,13
+Pulmonary Vein,1. HEART,0.0,0.0,0.0,0.0,1
+Valve Area,2. VALVES,0.0,0.0,0.0,0.0,4
+Geometry,2. VALVES,0.0,0.0,0.0,0.0,2
+Valve Inertia,2. VALVES,0.0,0.0,0.0,0.0,5
+Foramen Ovale,3. SHUNTS,0.0,0.0,0.0,0.0,2
+Ductus Art.,3. SHUNTS,0.0,0.0,0.0,0.0,3
+Ductus Venosus,3. SHUNTS,0.0,0.0,0.0,0.0,4
+Resistance,4. PLACENTA,0.0,0.0,0.0,0.0,4
+Compliance,4. PLACENTA,0.0,0.0,0.0,0.0,4
+Vasculature,5. LUNGS,0.0,0.0,0.0,0.0,2
+Cerebral,6/7. BRAIN (R),0.0,0.0,0.0,0.0,9
+Cerebral,6/7. BRAIN (L),0.0,0.0,0.0,0.0,9
+Upper Limb,8/9. ARMS (R),0.0,0.0,0.0,0.0,6
+Upper Limb,8/9. ARMS (L),0.0,0.0,0.0,0.0,6
+Lower Limb,11. LEGS,0.0,0.0,0.0,0.0,3
+Wall,12. AORTA,0.0,0.0,0.0,0.0,7
+Geometry,12. AORTA,0.0,0.0,0.0,0.0,5
+Arch,12. AORTA,0.0,0.0,0.0,0.0,9
+Trunk,13. PULM ART,0.0,0.0,0.0,0.0,4
+Systemic Return,14. VEINS,0.0,0.0,0.0,0.0,6
+Organs,15. ABDOMEN,0.0,0.0,0.0,0.0,10
+Perfusion,16. CORONARY,0.0,0.0,0.0,0.0,5

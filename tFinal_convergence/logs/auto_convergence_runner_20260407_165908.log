@@ -1,0 +1,232 @@
+Logging terminal output to: /Users/janre/Desktop/opencorProcess/tFinal_convergence/logs/auto_convergence_runner_20260407_165908.log
+======================================================================
+Auto-Convergence Runner  —  model_fetal_36
+======================================================================
+Model        : /Users/janre/Desktop/opencorProcess/model_fetal_36/Main.cellml
+Cardiac cycle: 0.43s
+Sweep        : 5.0s → 100.0s  step 5.0s
+Min runs     : 4
+Plateau window: 4 pts | rel_change < 0.15 | slope < 0.1
+======================================================================
+0
+
+======================================================================
+Adaptive convergence sweep
+  Range      : 5.0s  →  100.0s  (step 5.0s)
+  Plateau window : 4 points, rel_change < 0.15, slope < 0.1
+======================================================================
+  Running tFinal = 5.0s … metric = 1.074855e+00
+  Running tFinal = 10.0s … metric = 5.362618e-02
+  Running tFinal = 15.0s … metric = 1.422587e-02
+  Running tFinal = 20.0s … metric = 6.676677e-03
+
+  [Plateau check after 4 runs]
+  Valid data points  : 4
+  Window tFinals     : [np.float64(5.0), np.float64(10.0), np.float64(15.0), np.float64(20.0)]
+  Window values      : ['1.0749e+00', '5.3626e-02', '1.4226e-02', '6.6767e-03']
+  Relative spread    : 3.7174
+  Normalised slope   : 3.3868
+  — No plateau detected yet
+
+  Running tFinal = 25.0s … metric = 2.058249e-02
+
+  [Plateau check after 5 runs]
+  Valid data points  : 5
+  Window tFinals     : [np.float64(10.0), np.float64(15.0), np.float64(20.0), np.float64(25.0)]
+  Window values      : ['5.3626e-02', '1.4226e-02', '6.6767e-03', '2.0582e-02']
+  Relative spread    : 1.9745
+  Normalised slope   : 1.3460
+  — No plateau detected yet
+
+  Running tFinal = 30.0s … metric = 8.441024e-03
+
+  [Plateau check after 6 runs]
+  Valid data points  : 6
+  Window tFinals     : [np.float64(15.0), np.float64(20.0), np.float64(25.0), np.float64(30.0)]
+  Window values      : ['1.4226e-02', '6.6767e-03', '2.0582e-02', '8.4410e-03']
+  Relative spread    : 1.1141
+  Normalised slope   : 0.0829
+  — No plateau detected yet
+
+  Running tFinal = 35.0s … metric = 6.947360e-03
+
+  [Plateau check after 7 runs]
+  Valid data points  : 7
+  Window tFinals     : [np.float64(20.0), np.float64(25.0), np.float64(30.0), np.float64(35.0)]
+  Window values      : ['6.6767e-03', '2.0582e-02', '8.4410e-03', '6.9474e-03']
+  Relative spread    : 1.3043
+  Normalised slope   : 0.3188
+  — No plateau detected yet
+
+  Running tFinal = 40.0s … metric = 2.324379e-03
+
+  [Plateau check after 8 runs]
+  Valid data points  : 8
+  Window tFinals     : [np.float64(25.0), np.float64(30.0), np.float64(35.0), np.float64(40.0)]
+  Window values      : ['2.0582e-02', '8.4410e-03', '6.9474e-03', '2.3244e-03']
+  Relative spread    : 1.9071
+  Normalised slope   : 1.7632
+  — No plateau detected yet
+
+  Running tFinal = 45.0s … metric = 3.739884e-03
+
+  [Plateau check after 9 runs]
+  Valid data points  : 9
+  Window tFinals     : [np.float64(30.0), np.float64(35.0), np.float64(40.0), np.float64(45.0)]
+  Window values      : ['8.4410e-03', '6.9474e-03', '2.3244e-03', '3.7399e-03']
+  Relative spread    : 1.1405
+  Normalised slope   : 1.0475
+  — No plateau detected yet
+
+  Running tFinal = 50.0s … metric = 7.996955e-03
+
+  [Plateau check after 10 runs]
+  Valid data points  : 10
+  Window tFinals     : [np.float64(35.0), np.float64(40.0), np.float64(45.0), np.float64(50.0)]
+  Window values      : ['6.9474e-03', '2.3244e-03', '3.7399e-03', '7.9970e-03']
+  Relative spread    : 1.0800
+  Normalised slope   : 0.2607
+  — No plateau detected yet
+
+  Running tFinal = 55.0s … metric = 7.188069e-03
+
+  [Plateau check after 11 runs]
+  Valid data points  : 11
+  Window tFinals     : [np.float64(40.0), np.float64(45.0), np.float64(50.0), np.float64(55.0)]
+  Window values      : ['2.3244e-03', '3.7399e-03', '7.9970e-03', '7.1881e-03']
+  Relative spread    : 1.0678
+  Normalised slope   : 1.0644
+  — No plateau detected yet
+
+  Running tFinal = 60.0s … metric = 2.272789e-03
+
+  [Plateau check after 12 runs]
+  Valid data points  : 12
+  Window tFinals     : [np.float64(45.0), np.float64(50.0), np.float64(55.0), np.float64(60.0)]
+  Window values      : ['3.7399e-03', '7.9970e-03', '7.1881e-03', '2.2728e-03']
+  Relative spread    : 1.0801
+  Normalised slope   : 0.2949
+  — No plateau detected yet
+
+  Running tFinal = 65.0s … metric = 6.500572e-03
+
+  [Plateau check after 13 runs]
+  Valid data points  : 13
+  Window tFinals     : [np.float64(50.0), np.float64(55.0), np.float64(60.0), np.float64(65.0)]
+  Window values      : ['7.9970e-03', '7.1881e-03', '2.2728e-03', '6.5006e-03']
+  Relative spread    : 0.9557
+  Normalised slope   : 0.4710
+  — No plateau detected yet
+
+  Running tFinal = 70.0s … metric = 2.510416e-03
+
+  [Plateau check after 14 runs]
+  Valid data points  : 14
+  Window tFinals     : [np.float64(55.0), np.float64(60.0), np.float64(65.0), np.float64(70.0)]
+  Window values      : ['7.1881e-03', '2.2728e-03', '6.5006e-03', '2.5104e-03']
+  Relative spread    : 1.0644
+  Normalised slope   : 0.6370
+  — No plateau detected yet
+
+  Running tFinal = 75.0s … metric = 3.237013e-03
+
+  [Plateau check after 15 runs]
+  Valid data points  : 15
+  Window tFinals     : [np.float64(60.0), np.float64(65.0), np.float64(70.0), np.float64(75.0)]
+  Window values      : ['2.2728e-03', '6.5006e-03', '2.5104e-03', '3.2370e-03']
+  Relative spread    : 1.1646
+  Normalised slope   : 0.0907
+  — No plateau detected yet
+
+  Running tFinal = 80.0s … metric = 1.491728e-03
+
+  [Plateau check after 16 runs]
+  Valid data points  : 16
+  Window tFinals     : [np.float64(65.0), np.float64(70.0), np.float64(75.0), np.float64(80.0)]
+  Window values      : ['6.5006e-03', '2.5104e-03', '3.2370e-03', '1.4917e-03']
+  Relative spread    : 1.4582
+  Normalised slope   : 1.2489
+  — No plateau detected yet
+
+  Running tFinal = 85.0s … metric = 2.292511e-03
+
+  [Plateau check after 17 runs]
+  Valid data points  : 17
+  Window tFinals     : [np.float64(70.0), np.float64(75.0), np.float64(80.0), np.float64(85.0)]
+  Window values      : ['2.5104e-03', '3.2370e-03', '1.4917e-03', '2.2925e-03']
+  Relative spread    : 0.7324
+  Normalised slope   : 0.3020
+  — No plateau detected yet
+
+  Running tFinal = 90.0s … metric = 3.692966e-03
+
+  [Plateau check after 18 runs]
+  Valid data points  : 18
+  Window tFinals     : [np.float64(75.0), np.float64(80.0), np.float64(85.0), np.float64(90.0)]
+  Window values      : ['3.2370e-03', '1.4917e-03', '2.2925e-03', '3.6930e-03']
+  Relative spread    : 0.8218
+  Normalised slope   : 0.2429
+  — No plateau detected yet
+
+  Running tFinal = 95.0s … metric = 1.483012e-02
+
+  [Plateau check after 19 runs]
+  Valid data points  : 19
+  Window tFinals     : [np.float64(80.0), np.float64(85.0), np.float64(90.0), np.float64(95.0)]
+  Window values      : ['1.4917e-03', '2.2925e-03', '3.6930e-03', '1.4830e-02']
+  Relative spread    : 2.3918
+  Normalised slope   : 2.2279
+  — No plateau detected yet
+
+  Running tFinal = 100.0s … metric = 4.326994e-03
+
+  [Plateau check after 20 runs]
+  Valid data points  : 20
+  Window tFinals     : [np.float64(85.0), np.float64(90.0), np.float64(95.0), np.float64(100.0)]
+  Window values      : ['2.2925e-03', '3.6930e-03', '1.4830e-02', '4.3270e-03']
+  Relative spread    : 1.9946
+  Normalised slope   : 0.8229
+  — No plateau detected yet
+
+
+Convergence plot saved to: /Users/janre/Desktop/opencorProcess/tFinal_convergence/plots/auto_convergence.png
+Plateau detail plot saved to: /Users/janre/Desktop/opencorProcess/tFinal_convergence/plots/plateau_detail.png
+
+======================================================================
+RESULTS SUMMARY
+======================================================================
+
+Convergence values collected:
+  tFinal =   5.0s  →  1.074855e+00
+  tFinal =  10.0s  →  5.362618e-02
+  tFinal =  15.0s  →  1.422587e-02
+  tFinal =  20.0s  →  6.676677e-03
+  tFinal =  25.0s  →  2.058249e-02
+  tFinal =  30.0s  →  8.441024e-03
+  tFinal =  35.0s  →  6.947360e-03
+  tFinal =  40.0s  →  2.324379e-03
+  tFinal =  45.0s  →  3.739884e-03
+  tFinal =  50.0s  →  7.996955e-03
+  tFinal =  55.0s  →  7.188069e-03
+  tFinal =  60.0s  →  2.272789e-03
+  tFinal =  65.0s  →  6.500572e-03
+  tFinal =  70.0s  →  2.510416e-03
+  tFinal =  75.0s  →  3.237013e-03
+  tFinal =  80.0s  →  1.491728e-03
+  tFinal =  85.0s  →  2.292511e-03
+  tFinal =  90.0s  →  3.692966e-03
+  tFinal =  95.0s  →  1.483012e-02
+  tFinal = 100.0s  →  4.326994e-03
+
+Plateau analysis:
+  Valid data points  : 20
+  Window tFinals     : [np.float64(85.0), np.float64(90.0), np.float64(95.0), np.float64(100.0)]
+  Window values      : ['2.2925e-03', '3.6930e-03', '1.4830e-02', '4.3270e-03']
+  Relative spread    : 1.9946
+  Normalised slope   : 0.8229
+  — No plateau detected yet
+
+⚠ No plateau detected within 100.0s
+  Best available tFinal (lowest metric): 80.0s
+  Consider increasing T_MAX or relaxing plateau thresholds.
+======================================================================

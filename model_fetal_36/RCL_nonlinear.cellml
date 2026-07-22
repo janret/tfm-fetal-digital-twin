@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<model cmeta:id="RCL_nonlinear" name="RCL_nonlinear" xmlns="http://www.cellml.org/cellml/1.1#" xmlns:cellml="http://www.cellml.org/cellml/1.1#" xmlns:cmeta="http://www.cellml.org/metadata/1.0#" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <import xlink:href="Units.cellml">
+        <units name="UnitP" units_ref="UnitP"/>
+        <units name="UnitQ" units_ref="UnitQ"/>
+        <units name="UnitR" units_ref="UnitR"/>
+        <units name="UnitV" units_ref="UnitV"/>
+        <units name="UnitC" units_ref="UnitC"/>
+        <units name="UnitL" units_ref="UnitL"/>
+        <units name="UnitK" units_ref="UnitK"/>
+    </import>
+    <component name="RCL_nonlinear">
+        <variable initial_value="0." name="Pi" public_interface="out" units="UnitP"/>
+        <variable name="Po" public_interface="in" units="UnitP"/>
+        <variable initial_value="0." name="Qo" public_interface="out" units="UnitQ"/>
+        <variable name="Qi" public_interface="in" units="UnitQ"/>
+        <variable name="t" public_interface="in" units="second"/>
+        <variable initial_value="0" name="V" units="UnitV"/>
+        <variable name="R" public_interface="in" units="UnitR"/>
+        <variable name="C" public_interface="in" units="UnitC"/>
+        <variable name="L" public_interface="in" units="UnitL"/>
+        <variable name="P0i" public_interface="in" units="UnitP"/>
+        <variable name="Q0o" public_interface="in" units="UnitQ"/>
+        <variable name="Bhere" public_interface="in" units="UnitK"/>
+        <variable name="Bprox" public_interface="in" units="UnitK"/>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+                <eq/>
+                <apply>
+                    <diff/>
+                    <bvar>
+                        <ci>t</ci>
+                    </bvar>
+                    <ci>Pi</ci>
+                </apply>
+                <apply>
+                    <divide/>
+                    <apply>
+                        <minus/>
+                        <ci>Qi</ci>
+                        <ci>Qo</ci>
+                    </apply>
+                    <ci>C</ci>
+                </apply>
+            </apply>
+            <apply>
+                <eq/>
+                <apply>
+                    <diff/>
+                    <bvar>
+                        <ci>t</ci>
+                    </bvar>
+                    <ci>Qo</ci>
+                </apply>
+                <apply>
+                    <divide/>
+                    <apply>
+                        <minus/>
+                        <apply>
+                            <minus/>
+                            <apply>
+                                <minus/>
+                                <ci>Pi</ci>
+                                <ci>Po</ci>
+                            </apply>
+                            <apply>
+                                <times/>
+                                <ci>R</ci>
+                                <ci>Qo</ci>
+                            </apply>
+                        </apply>
+                        <apply>
+                            <times/>
+                            <apply>
+                                <minus/>
+                                <ci>Bhere</ci>
+                                <ci>Bprox</ci>
+                            </apply>
+                            <ci>Qo</ci>
+                            <apply>
+                                <abs/>
+                                <ci>Qo</ci>
+                            </apply>
+                        </apply>
+                    </apply>
+                    <ci>L</ci>
+                </apply>
+            </apply>
+            <apply>
+                <eq/>
+                <apply>
+                    <diff/>
+                    <bvar>
+                        <ci>t</ci>
+                    </bvar>
+                    <ci>V</ci>
+                </apply>
+                <apply>
+                    <minus/>
+                    <ci>Qi</ci>
+                    <ci>Qo</ci>
+                </apply>
+            </apply>
+        </math>
+    </component>
+</model>

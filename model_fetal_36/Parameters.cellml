@@ -1,0 +1,192 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<model cmeta:id="Parameters" name="Parameters" xmlns="http://www.cellml.org/cellml/1.1#" xmlns:cellml="http://www.cellml.org/cellml/1.1#" xmlns:cmeta="http://www.cellml.org/metadata/1.0#" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <import xlink:href="Units.cellml">
+        <units name="UnitR" units_ref="UnitR"/>
+        <units name="UnitC" units_ref="UnitC"/>
+        <units name="UnitP" units_ref="UnitP"/>
+        <units name="UnitQ" units_ref="UnitQ"/>
+        <units name="UnitV" units_ref="UnitV"/>
+        <units name="UnitL" units_ref="UnitL"/>
+        <units name="UnitK" units_ref="UnitK"/>
+        <units name="UnitKfo" units_ref="UnitKfo"/>
+        <units name="UnitE" units_ref="UnitE"/>
+        <units name="Unitv" units_ref="Unitv"/>
+        <units name="Unitl" units_ref="Unitl"/>
+        <units name="UnitA" units_ref="UnitA"/>
+        <units name="UnitKxi" units_ref="UnitKxi"/>
+        <units name="UnitLparam" units_ref="UnitLparam"/>
+        <units name="UnitBparam" units_ref="UnitBparam"/>
+    </import>
+    <component name="Parameters">
+        <variable initial_value="0.43" name="T" public_interface="out" units="second"/>
+        <variable initial_value="0.00001" name="Rfoo" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.0005" name="Cfoo" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.00001" name="Lfoo" public_interface="out" units="UnitL"/>
+        <variable initial_value="0." name="P0foo" public_interface="out" units="UnitP"/>
+        <variable initial_value="0." name="Q0foo" public_interface="out" units="UnitQ"/>
+        <variable initial_value="23.5" name="Vlv0" public_interface="out" units="UnitV"/>
+        <variable initial_value="23.5" name="Vrv0" public_interface="out" units="UnitV"/>
+        <variable initial_value="23.5" name="Vla0" public_interface="out" units="UnitV"/>
+        <variable initial_value="23.5" name="Vra0" public_interface="out" units="UnitV"/>
+        <variable initial_value="2." name="Lscini" public_interface="out" units="Unitl"/>
+        <variable initial_value="0.0" name="C0" public_interface="out" units="dimensionless"/>
+        <variable initial_value="0.02" name="Crest" public_interface="out" units="dimensionless"/>
+        <variable initial_value="2." name="Lsref" public_interface="out" units="Unitl"/>
+        <variable initial_value="3." name="kS_v" public_interface="out" units="dimensionless"/>
+        <variable initial_value="0.14" name="p_trise_v" public_interface="out" units="dimensionless"/>
+        <variable initial_value="0.08" name="p_td_v" public_interface="out" units="dimensionless"/>
+        <variable initial_value="18.4" name="spas_v" public_interface="out" units="UnitP"/>
+        <variable initial_value="246" name="sact_v" public_interface="out" units="UnitP"/>
+        <variable initial_value="7." name="vmax_v" public_interface="out" units="Unitv"/>
+        <variable initial_value="0.28" name="p_tact_v" public_interface="out" units="second"/>
+        <variable initial_value="8.9973" name="Vwall_lv" public_interface="out" units="UnitV"/>
+        <variable initial_value="20.43225" name="Amref_lv" public_interface="out" units="UnitA"/>
+        <variable initial_value="3" name="Amdead_lv" public_interface="out" units="UnitA"/>
+        <variable initial_value="8.9973" name="Vwall_rv" public_interface="out" units="UnitV"/>
+        <variable initial_value="20.43225" name="Amref_rv" public_interface="out" units="UnitA"/>
+        <variable initial_value="3" name="Amdead_rv" public_interface="out" units="UnitA"/>
+        <variable initial_value="0.375" name="delay_lv" public_interface="out" units="second"/>
+        <variable initial_value="0.375" name="delay_rv" public_interface="out" units="second"/>
+        <variable initial_value="2.25" name="kS_a" public_interface="out" units="dimensionless"/>
+        <variable initial_value="0.18" name="p_trise_a" public_interface="out" units="dimensionless"/>
+        <variable initial_value="0.10" name="p_td_a" public_interface="out" units="dimensionless"/>
+        <variable initial_value="45" name="spas_a" public_interface="out" units="UnitP"/>
+        <variable initial_value="110" name="sact_a" public_interface="out" units="UnitP"/>
+        <variable initial_value="10.5" name="vmax_a" public_interface="out" units="Unitv"/>
+        <variable initial_value="0.10" name="p_tact_a" public_interface="out" units="second"/>
+        <variable initial_value="1.232" name="Vwall_la" public_interface="out" units="UnitV"/>
+        <variable initial_value="7.5825" name="Amref_la" public_interface="out" units="UnitA"/>
+        <variable initial_value="3" name="Amdead_la" public_interface="out" units="UnitA"/>
+        <variable initial_value="1.232" name="Vwall_ra" public_interface="out" units="UnitV"/>
+        <variable initial_value="7.5825" name="Amref_ra" public_interface="out" units="UnitA"/>
+        <variable initial_value="3" name="Amdead_ra" public_interface="out" units="UnitA"/>
+        <variable initial_value="0.325" name="delay_la" public_interface="out" units="second"/>
+        <variable initial_value="0.325" name="delay_ra" public_interface="out" units="second"/>
+        <variable initial_value="186.04789" name="Kaovo" public_interface="out" units="UnitKxi"/>
+        <variable initial_value="29.76766" name="Kaovc_p" public_interface="out" units="UnitKxi"/>
+        <variable initial_value="186.04789" name="Kaovc_n" public_interface="out" units="UnitKxi"/>
+        <variable initial_value="74.41915686963517" name="Kmivo" public_interface="out" units="UnitKxi"/>
+        <variable initial_value="99.21934" name="Kmivc_p" public_interface="out" units="UnitKxi"/>
+        <variable initial_value="186.04789" name="Kmivc_n" public_interface="out" units="UnitKxi"/>
+        <variable initial_value="186.04789" name="Kpvvo" public_interface="out" units="UnitKxi"/>
+        <variable initial_value="49.61897" name="Kpvvc_p" public_interface="out" units="UnitKxi"/>
+        <variable initial_value="186.04789" name="Kpvvc_n" public_interface="out" units="UnitKxi"/>
+        <variable initial_value="74.41915686963517" name="Ktrvo" public_interface="out" units="UnitKxi"/>
+        <variable initial_value="99.21934" name="Ktrvc_p" public_interface="out" units="UnitKxi"/>
+        <variable initial_value="186.04789" name="Ktrvc_n" public_interface="out" units="UnitKxi"/>
+        <variable initial_value="180" name="Kfovo" public_interface="out" units="UnitKxi"/>
+        <variable initial_value="1000" name="Kfovc_p" public_interface="out" units="UnitKxi"/>
+        <variable initial_value="1000" name="Kfovc_n" public_interface="out" units="UnitKxi"/>
+        <variable initial_value="0.00034289" name="L_param" public_interface="out" units="UnitLparam"/>
+        <variable initial_value="0.0011665" name="L_min_ao" public_interface="out" units="UnitL"/>
+        <variable initial_value="0.0011665" name="L_min_mi" public_interface="out" units="UnitL"/>
+        <variable initial_value="0.002333078603077328" name="L_min_pv" public_interface="out" units="UnitL"/>
+        <variable initial_value="0.0011665" name="L_min_tr" public_interface="out" units="UnitL"/>
+        <variable initial_value="0.0011665" name="L_min_fo" public_interface="out" units="UnitL"/>
+        <variable initial_value="0.410" name="Aao" public_interface="out" units="UnitA"/>
+        <variable initial_value="0.553" name="Ami" public_interface="out" units="UnitA"/>
+        <variable initial_value="0.493" name="Apv" public_interface="out" units="UnitA"/>
+        <variable initial_value="0.596" name="Atr" public_interface="out" units="UnitA"/>
+        <variable initial_value="0.471" name="Afo" public_interface="out" units="UnitA"/>
+        <variable initial_value="3.975e-4" name="B_param" public_interface="out" units="UnitBparam"/>
+        <variable initial_value="0.04887" name="Rdtao" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.06807" name="Rdaao" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.00448" name="Rpa" public_interface="out" units="UnitR"/>
+        <variable initial_value="11.4" name="Rlung" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.02766" name="Rda" public_interface="out" units="UnitR"/>
+        <variable initial_value="91.8888" name="Relg" public_interface="out" units="UnitR"/>
+        <variable initial_value="38.572" name="Rmea" public_interface="out" units="UnitR"/>
+        <variable initial_value="7.94122" name="Rporv" public_interface="out" units="UnitR"/>
+        <variable initial_value="19.853" name="Rrea" public_interface="out" units="UnitR"/>
+        <variable initial_value="15.88" name="Rrev" public_interface="out" units="UnitR"/>
+        <variable initial_value="1.5274" name="Rua" public_interface="out" units="UnitR"/>
+        <variable initial_value="2.67" name="Rplac" public_interface="out" units="UnitR"/>
+        <variable initial_value="2" name="Rplac_prox" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.2803" name="Ruv" public_interface="out" units="UnitR"/>
+        <variable initial_value="10.5" name="Rfa" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.68074" name="Rfv" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.25" name="Rha" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.16005" name="Rhv" public_interface="out" units="UnitR"/>
+        <variable initial_value="1.5522" name="Rdv_fo" public_interface="out" units="UnitR"/>
+        <variable initial_value="29.492" name="Rdv_ra" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.40968" name="Rsvc" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.00171" name="Rivc" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.38857" name="Rivc_ra" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.20923" name="Rivc_la" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.5691" name="Rla" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.21" name="Kfo" public_interface="out" units="UnitKfo"/>
+        <variable initial_value="0.01346" name="Bda" public_interface="out" units="UnitK"/>
+        <variable initial_value="0.001537" name="Bmpa" public_interface="out" units="UnitK"/>
+        <variable initial_value="0.306" name="Kdv_fo" public_interface="out" units="UnitK"/>
+        <variable initial_value="5.81" name="Kdv_ra" public_interface="out" units="UnitK"/>
+        <variable initial_value="0.0000894" name="Lda" public_interface="out" units="UnitL"/>
+        <variable initial_value="0.00243" name="Lpa" public_interface="out" units="UnitL"/>
+        <variable initial_value="0.013686" name="Cua" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.07" name="Cao1" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.04228" name="Cao2" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.08455" name="Cpa" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.33821" name="Clung" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.21138" name="Cinte" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.01691" name="Ckid" public_interface="out" units="UnitC"/>
+        <variable initial_value="2.53659" name="Che" public_interface="out" units="UnitC"/>
+        <variable initial_value="1.2683" name="Cplac" public_interface="out" units="UnitC"/>
+        <variable initial_value="3.38212" name="Cleg" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.25366" name="Cuv" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.8455" name="Csvc" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.50732" name="Civc" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.00782" name="Risthm" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.00743" name="Bisthm" public_interface="out" units="UnitK"/>
+        <variable initial_value="0.00576" name="BdAoA" public_interface="out" units="UnitK"/>
+        <variable initial_value="0.00733" name="Raa" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.0059" name="RaAoA" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.00832" name="RdAoA" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.02529" name="Rbct" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.3706" name="R_L_CCA" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.6324" name="R_L_ICA" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.16147" name="R_L_SC" public_interface="out" units="UnitR"/>
+        <variable initial_value="48" name="R_L_ub" public_interface="out" units="UnitR"/>
+        <variable initial_value="15.5" name="R_L_br" public_interface="out" units="UnitR"/>
+        <variable initial_value="18" name="R_L_ub_p" public_interface="out" units="UnitR"/>
+        <variable initial_value="1" name="R_L_br_p" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.259" name="R_R_CCA" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.6324" name="R_R_ICA" public_interface="out" units="UnitR"/>
+        <variable initial_value="0.16147" name="R_R_SC" public_interface="out" units="UnitR"/>
+        <variable initial_value="48" name="R_R_ub" public_interface="out" units="UnitR"/>
+        <variable initial_value="15.5" name="R_R_br" public_interface="out" units="UnitR"/>
+        <variable initial_value="18" name="R_R_ub_p" public_interface="out" units="UnitR"/>
+        <variable initial_value="1" name="R_R_br_p" public_interface="out" units="UnitR"/>
+        <variable initial_value="48" name="R0_Coronary" public_interface="out" units="UnitR"/>
+        <variable initial_value="10" name="k_Coronary" public_interface="out" units="dimensionless"/>
+        <variable initial_value="1" name="n_Coronary" public_interface="out" units="dimensionless"/>
+        <variable initial_value="25" name="Ps_Coronary" public_interface="out" units="UnitP"/>
+        <variable initial_value="0.0000104" name="Listhm" public_interface="out" units="UnitL"/>
+        <variable initial_value="0.0000521" name="Laa" public_interface="out" units="UnitL"/>
+        <variable initial_value="0.0000209" name="LaAoA" public_interface="out" units="UnitL"/>
+        <variable initial_value="0.000028" name="LdAoA" public_interface="out" units="UnitL"/>
+        <variable initial_value="0.0000411" name="Lbct" public_interface="out" units="UnitL"/>
+        <variable initial_value="0.00005" name="Ldv" public_interface="out" units="UnitL"/>
+        <variable initial_value="0.0003575" name="L_L_CCA" public_interface="out" units="UnitL"/>
+        <variable initial_value="0.000469" name="L_L_ICA" public_interface="out" units="UnitL"/>
+        <variable initial_value="0.000125" name="L_L_SC" public_interface="out" units="UnitL"/>
+        <variable initial_value="0.0003003" name="L_R_CCA" public_interface="out" units="UnitL"/>
+        <variable initial_value="0.0003003" name="L_R_CCO" public_interface="out" units="UnitL"/>
+        <variable initial_value="0.000469" name="L_R_ICA" public_interface="out" units="UnitL"/>
+        <variable initial_value="0.000125" name="L_R_SC" public_interface="out" units="UnitL"/>
+        <variable initial_value="0.001504" name="Cisthm" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.0708" name="Caa" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.00209" name="CaAoA" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.00176" name="CdAoA" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.001907" name="Cbct" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.00374" name="C_L_CCA" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.001015" name="C_L_ICA" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.000844" name="C_L_SC" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.07187" name="C_L_ub" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.0138" name="C_L_br" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.00262" name="C_R_CCA" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.001015" name="C_R_ICA" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.000844" name="C_R_SC" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.22998" name="C_R_ub" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.0138" name="C_R_br" public_interface="out" units="UnitC"/>
+        <variable initial_value="0.0157" name="Adv" public_interface="out" units="UnitA"/>
+    </component>
+</model>

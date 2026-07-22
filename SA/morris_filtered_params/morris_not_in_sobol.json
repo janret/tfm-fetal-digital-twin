@@ -1,0 +1,17 @@
+{
+  "actual_morris_only_count": 11,
+  "morris_only_parameters": [
+    "Parameters.Adv",
+    "Parameters.L_L_SC",
+    "Parameters.L_R_CCO",
+    "Parameters.L_R_SC",
+    "Parameters.Lbct",
+    "Parameters.Ldv",
+    "Parameters.Lscini",
+    "Parameters.Vla0",
+    "Parameters.Vlv0",
+    "Parameters.Vra0",
+    "Parameters.Vrv0"
+  ],
+  "in_both_count": 118
+}

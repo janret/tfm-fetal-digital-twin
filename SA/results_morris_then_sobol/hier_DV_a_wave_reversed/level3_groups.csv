@@ -1,0 +1,16 @@
+Group,mu_star_avg,sigma_avg,n_params
+1. HEART,0.0,0.0,20
+2. VALVES,0.0,0.0,11
+3. SHUNTS,0.0,0.0,9
+4. PLACENTA,0.0,0.0,8
+5. LUNGS,0.0,0.0,2
+6/7. BRAIN (R),0.0,0.0,9
+6/7. BRAIN (L),0.0,0.0,9
+8/9. ARMS (R),0.0,0.0,6
+8/9. ARMS (L),0.0,0.0,6
+11. LEGS,0.0,0.0,3
+12. AORTA,0.0,0.0,21
+13. PULM ART,0.0,0.0,4
+14. VEINS,0.0,0.0,6
+15. ABDOMEN,0.0,0.0,10
+16. CORONARY,0.0,0.0,5

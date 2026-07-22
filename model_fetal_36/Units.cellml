@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<model cmeta:id="Units" name="Units" xmlns="http://www.cellml.org/cellml/1.1#" xmlns:cellml="http://www.cellml.org/cellml/1.1#" xmlns:cmeta="http://www.cellml.org/metadata/1.0#">
+    <units name="UnitP">
+        <unit multiplier="133" units="pascal"/>
+    </units>
+    <units name="UnitA">
+        <unit exponent="2" multiplier="0.01" units="meter"/>
+    </units>
+    <units name="UnitQ">
+        <unit units="UnitV"/>
+        <unit exponent="-1" units="second"/>
+    </units>
+    <units name="UnitVel">
+        <unit units="UnitQ"/>
+        <unit exponent="-1" multiplier="1e-04" units="meter"/>
+    </units>
+    <units name="UnitR">
+        <unit units="UnitP"/>
+        <unit exponent="-1" units="UnitQ"/>
+    </units>
+    <units name="UnitC">
+        <unit exponent="-1" units="UnitP"/>
+        <unit units="UnitV"/>
+    </units>
+    <units name="UnitK">
+        <unit units="UnitP"/>
+        <unit exponent="-2" units="UnitQ"/>
+    </units>
+    <units name="UnitKfo">
+        <unit units="UnitP"/>
+        <unit exponent="-0.625" units="UnitQ"/>
+    </units>
+    <units name="UnitL">
+        <unit units="UnitP"/>
+        <unit exponent="-1" units="UnitQ"/>
+        <unit units="second"/>
+    </units>
+    <units name="UnitV">
+        <unit multiplier="0.001" units="litre"/>
+    </units>
+    <units name="UnitE">
+        <unit exponent="-1" units="UnitC"/>
+    </units>
+    <units name="Unitl">
+        <unit multiplier="1e-06" units="meter"/>
+    </units>
+    <units name="Unitc">
+        <unit exponent="-1" multiplier="0.01" units="meter"/>
+    </units>
+    <units name="UnitT">
+        <unit units="UnitP"/>
+        <unit multiplier="0.01" units="meter"/>
+    </units>
+    <units name="Unitv">
+        <unit units="Unitl"/>
+        <unit exponent="-1" units="second"/>
+    </units>
+    <units name="UnitKxi">
+        <unit exponent="-1" units="UnitP"/>
+        <unit exponent="-1" units="second"/>
+    </units>
+    <units name="UnitLparam">
+        <unit units="UnitL"/>
+        <unit units="UnitA"/>
+    </units>
+    <units name="UnitB">
+        <unit units="UnitP"/>
+        <unit exponent="-2" units="UnitQ"/>
+        <unit exponent="2" units="second"/>
+    </units>
+    <units name="UnitBparam">
+        <unit units="UnitB"/>
+        <unit units="UnitA"/>
+    </units>
+    <units name="ode_s">
+        <unit exponent="-1" units="second"/>
+    </units>
+</model>

@@ -1,0 +1,26 @@
+{
+  "description": "Thesis cohort: Run A (Doppler only) vs Run C (lambda=1.5 + sarc reg) for patients 814, 924, 933, 952",
+  "output_dir": "Optimization/results/thesis_compare_cohort",
+  "patients": [
+    {
+      "patient_id": 814,
+      "A": "Optimization/results/814_A_doppler_only_20260609_192007",
+      "C": "Optimization/results/814_C_timing_l15_sarc_20260609_192029"
+    },
+    {
+      "patient_id": 924,
+      "A": "Optimization/results/924_A_doppler_only_20260609_192031",
+      "C": "Optimization/results/924_C_timing_l15_sarc_20260609_192031"
+    },
+    {
+      "patient_id": 933,
+      "A": "Optimization/results/933_A_doppler_only_20260609_174429",
+      "C": "Optimization/results/933_C_timing_l15_sarc_20260609_174432"
+    },
+    {
+      "patient_id": 952,
+      "A": "Optimization/results/952_A_doppler_only_20260609_193040",
+      "C": "Optimization/results/952_C_timing_l15_sarc_20260609_193559"
+    }
+  ]
+}

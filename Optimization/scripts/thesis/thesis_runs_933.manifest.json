@@ -1,0 +1,25 @@
+{
+  "patient_id": 933,
+  "description": "Thesis objective-function comparison for patient 933. Fill in results_dir paths after HPC jobs complete.",
+  "output_dir": "Optimization/results/thesis_compare_933",
+  "runs": [
+    {
+      "id": "A",
+      "label": "Doppler only (no cardiac timing)",
+      "results_dir": "Optimization/results/933_A_doppler_only_20260609_174429",
+      "notes": "Run: sbatch run_thesis_study.sh 933 A"
+    },
+    {
+      "id": "B",
+      "label": "Doppler + timing (lambda=0.3, no sarc reg)",
+      "results_dir": "Optimization/results/933_20260609_160815",
+      "notes": "Existing production run (June 2026)"
+    },
+    {
+      "id": "C",
+      "label": "Doppler + timing (lambda=1.5, sarc reg)",
+      "results_dir": "Optimization/results/933_C_timing_l15_sarc_20260609_174432",
+      "notes": "Run: sbatch run_thesis_study.sh 933 C"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+S1,S1_conf,ST,ST_conf,Parameter,Group,Subgroup
+,,,,Parameters.p_trise_a,1. HEART,Elastance Shape
+,,,,Parameters.p_trise_v,1. HEART,Elastance Shape
+,,,,Parameters.Amdead_la,1. HEART,Heart Property
+,,,,Parameters.Amdead_lv,1. HEART,Heart Property
+,,,,Parameters.Amdead_ra,1. HEART,Heart Property
+,,,,Parameters.Amdead_rv,1. HEART,Heart Property
+,,,,Parameters.Amref_la,1. HEART,Heart Property
+,,,,Parameters.Amref_lv,1. HEART,Heart Property
+,,,,Parameters.Amref_ra,1. HEART,Heart Property
+,,,,Parameters.Amref_rv,1. HEART,Heart Property
+,,,,Parameters.Vwall_la,1. HEART,Heart Property
+,,,,Parameters.Vwall_lv,1. HEART,Heart Property
+,,,,Parameters.Vwall_ra,1. HEART,Heart Property
+,,,,Parameters.Vwall_rv,1. HEART,Heart Property
+,,,,Parameters.Rla,1. HEART,Pulmonary Vein
+,,,,Parameters.Ami,2. VALVES,Valve Area
+,,,,Parameters.Atr,2. VALVES,Valve Area
+,,,,Parameters.Aao,2. VALVES,Valve Area
+,,,,Parameters.Apv,2. VALVES,Valve Area
+,,,,Parameters.L_param,2. VALVES,Geometry
+,,,,Parameters.B_param,2. VALVES,Geometry
+,,,,Parameters.L_min_mi,2. VALVES,Valve Inertia
+,,,,Parameters.L_min_tr,2. VALVES,Valve Inertia
+,,,,Parameters.L_min_ao,2. VALVES,Valve Inertia
+,,,,Parameters.L_min_pv,2. VALVES,Valve Inertia
+,,,,Parameters.L_min_fo,2. VALVES,Valve Inertia
+,,,,Parameters.Kdv_fo,3. SHUNTS,Foramen Ovale
+,,,,Parameters.Rdv_fo,3. SHUNTS,Foramen Ovale
+,,,,Parameters.Rda,3. SHUNTS,Ductus Art.
+,,,,Parameters.Lda,3. SHUNTS,Ductus Art.
+,,,,Parameters.Bda,3. SHUNTS,Ductus Art.
+,,,,Parameters.RdAoA,12. AORTA,Arch
+,,,,Parameters.LdAoA,12. AORTA,Arch
+,,,,Parameters.CdAoA,12. AORTA,Arch
+,,,,Parameters.Kdv_ra,3. SHUNTS,Ductus Venosus
+,,,,Parameters.Rdv_ra,3. SHUNTS,Ductus Venosus
+,,,,Parameters.Rplac,4. PLACENTA,Resistance
+,,,,Parameters.Rplac_prox,4. PLACENTA,Resistance
+,,,,Parameters.Rua,4. PLACENTA,Resistance
+,,,,Parameters.Ruv,4. PLACENTA,Resistance
+,,,,Parameters.Cplac,4. PLACENTA,Compliance
+,,,,Parameters.Cfoo,4. PLACENTA,Compliance
+,,,,Parameters.Cuv,4. PLACENTA,Compliance
+,,,,Parameters.Cua,4. PLACENTA,Compliance
+,,,,Parameters.Rlung,5. LUNGS,Vasculature
+,,,,Parameters.Clung,5. LUNGS,Vasculature
+,,,,Parameters.R_R_br,6/7. BRAIN (R),Cerebral
+,,,,Parameters.C_R_br,6/7. BRAIN (R),Cerebral
+,,,,Parameters.R_R_br_p,6/7. BRAIN (R),Cerebral
+,,,,Parameters.R_L_br,6/7. BRAIN (L),Cerebral
+,,,,Parameters.C_L_br,6/7. BRAIN (L),Cerebral
+,,,,Parameters.R_L_br_p,6/7. BRAIN (L),Cerebral
+,,,,Parameters.R_R_ICA,6/7. BRAIN (R),Cerebral
+,,,,Parameters.R_R_CCA,6/7. BRAIN (R),Cerebral
+,,,,Parameters.C_R_ICA,6/7. BRAIN (R),Cerebral
+,,,,Parameters.C_R_CCA,6/7. BRAIN (R),Cerebral
+,,,,Parameters.L_R_ICA,6/7. BRAIN (R),Cerebral
+,,,,Parameters.L_R_CCA,6/7. BRAIN (R),Cerebral
+,,,,Parameters.R_L_ICA,6/7. BRAIN (L),Cerebral
+,,,,Parameters.R_L_CCA,6/7. BRAIN (L),Cerebral
+,,,,Parameters.C_L_ICA,6/7. BRAIN (L),Cerebral
+,,,,Parameters.C_L_CCA,6/7. BRAIN (L),Cerebral
+,,,,Parameters.L_L_ICA,6/7. BRAIN (L),Cerebral
+,,,,Parameters.L_L_CCA,6/7. BRAIN (L),Cerebral
+,,,,Parameters.R_R_SC,8/9. ARMS (R),Upper Limb
+,,,,Parameters.C_R_SC,8/9. ARMS (R),Upper Limb
+,,,,Parameters.R_R_ub,8/9. ARMS (R),Upper Limb
+,,,,Parameters.C_R_ub,8/9. ARMS (R),Upper Limb
+,,,,Parameters.R_R_ub_p,8/9. ARMS (R),Upper Limb
+,,,,Parameters.R_L_SC,8/9. ARMS (L),Upper Limb
+,,,,Parameters.C_L_SC,8/9. ARMS (L),Upper Limb
+,,,,Parameters.R_L_ub,8/9. ARMS (L),Upper Limb
+,,,,Parameters.C_L_ub,8/9. ARMS (L),Upper Limb
+,,,,Parameters.R_L_ub_p,8/9. ARMS (L),Upper Limb
+,,,,Parameters.Rfa,11. LEGS,Lower Limb
+,,,,Parameters.Cleg,11. LEGS,Lower Limb
+,,,,Parameters.Rfv,11. LEGS,Lower Limb
+,,,,Parameters.Rdaao,12. AORTA,Wall
+,,,,Parameters.BdAoA,12. AORTA,Geometry
+,,,,Parameters.Listhm,12. AORTA,Geometry
+,,,,Parameters.Risthm,12. AORTA,Geometry
+,,,,Parameters.Cisthm,12. AORTA,Geometry
+,,,,Parameters.Bisthm,12. AORTA,Geometry
+,,,,Parameters.Raa,12. AORTA,Wall
+,,,,Parameters.Caa,12. AORTA,Wall
+,,,,Parameters.Laa,12. AORTA,Wall
+,,,,Parameters.Cao1,12. AORTA,Wall
+,,,,Parameters.Cao2,12. AORTA,Wall
+,,,,Parameters.Rdtao,12. AORTA,Wall
+,,,,Parameters.Rbct,12. AORTA,Arch
+,,,,Parameters.Cbct,12. AORTA,Arch
+,,,,Parameters.RaAoA,12. AORTA,Arch
+,,,,Parameters.CaAoA,12. AORTA,Arch
+,,,,Parameters.LaAoA,12. AORTA,Arch
+,,,,Parameters.Rpa,13. PULM ART,Trunk
+,,,,Parameters.Cpa,13. PULM ART,Trunk
+,,,,Parameters.Lpa,13. PULM ART,Trunk
+,,,,Parameters.Bmpa,13. PULM ART,Trunk
+,,,,Parameters.Rivc,14. VEINS,Systemic Return
+,,,,Parameters.Civc,14. VEINS,Systemic Return
+,,,,Parameters.Rsvc,14. VEINS,Systemic Return
+,,,,Parameters.Csvc,14. VEINS,Systemic Return
+,,,,Parameters.Rivc_ra,14. VEINS,Systemic Return
+,,,,Parameters.Rivc_la,14. VEINS,Systemic Return
+,,,,Parameters.Rporv,15. ABDOMEN,Organs
+,,,,Parameters.Relg,15. ABDOMEN,Organs
+,,,,Parameters.Rrev,15. ABDOMEN,Organs
+,,,,Parameters.Rha,15. ABDOMEN,Organs
+,,,,Parameters.Rhv,15. ABDOMEN,Organs
+,,,,Parameters.Che,15. ABDOMEN,Organs
+,,,,Parameters.Rrea,15. ABDOMEN,Organs
+,,,,Parameters.Ckid,15. ABDOMEN,Organs
+,,,,Parameters.Rmea,15. ABDOMEN,Organs
+,,,,Parameters.Cinte,15. ABDOMEN,Organs
+,,,,Parameters.R0_Coronary,16. CORONARY,Perfusion
+,,,,Parameters.Ps_Coronary,16. CORONARY,Perfusion
+,,,,Parameters.k_Coronary,16. CORONARY,Perfusion
+,,,,Parameters.n_Coronary,16. CORONARY,Perfusion
