@@ -19,7 +19,7 @@ Routine fetal Doppler indices (UA, MCA, DV, cardiac valves, …) are clinically 
 - Author: Jan Reglà Torrents  
 - Supervisors: Gabriel Bernardino Perez, Inma Villanueva Baxarias
 
-**Main finding (summary):** biomarker selection dominated optimiser choice—angle-independent Doppler indices were more robust calibration targets than velocity-derived peaks; sensitivity-guided parameter subsets and physiological penalties were essential for plausible twins.
+**Main finding (summary):** biomarker selection dominated optimiser choice. Angle-independent Doppler indices were more robust calibration targets than velocity-derived peaks; sensitivity-guided parameter subsets and physiological penalties were essential for plausible twins.
 
 ## Repository map
 
